@@ -642,8 +642,13 @@
             <form
               id="contact-form"
               class="contact-form"
+              action="https://api.web3forms.com/submit"
               method="POST"
             >
+              <input type="hidden" name="access_key" value="048f883c-ba4c-485e-80c5-694d87ecf0d1">
+              <input type="hidden" name="from_name" value="Site bens2i">
+              <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" hidden>
+
               <div class="form-field">
                 <label class="form-label" for="name">Nome</label>
                 <input

@@ -298,7 +298,7 @@ def check_js(errors: list[str]) -> None:
     required_js = [
         "portfolio_theme",
         "data-demo-title",
-        "https://formsubmit.co/ajax/benjibenisi2@gmail.com",
+        "https://api.web3forms.com/submit",
         "contato@bens2i.com",
         "phone",
         "mailto:",
@@ -308,6 +308,8 @@ def check_js(errors: list[str]) -> None:
     for item in required_js:
         if item not in js_text:
             errors.append(f"Trecho funcional ausente em assets/js/app.js: {item}")
+    if "benjibenisi2@gmail.com" in js_text:
+        errors.append("E-mail pessoal nao deve ficar exposto em assets/js/app.js")
 
 
 def check_privacy_and_placeholders(errors: list[str]) -> None:

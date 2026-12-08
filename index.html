@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>bens2i — Ferramentas e Projetos</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --badge-bg: #eff6ff;
+      --badge-text: #1d4ed8;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #60a5fa;
+        --badge-bg: #1e293b;
+        --badge-text: #93c5fd;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 3rem 1.25rem;
+    }
+
+    .container {
+      max-width: 840px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 2.5rem;
+    }
+
+    header h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      color: var(--muted);
+      margin-top: 0.35rem;
+      font-size: 1rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+
+    .badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      margin-bottom: 0.85rem;
+    }
+
+    .card h2 {
+      font-size: 1.15rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .card .link-label {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>bens2i</h1>
+      <p>Ferramentas e utilitários web gratuitos.</p>
+    </header>
+
+    <main class="grid">
+      <!-- Projeto 1 -->
+      <a class="card" href="./extrator-faturas/">
+        <div>
+          <span class="badge">Finanças</span>
+          <h2>Extrator de Faturas PDF</h2>
+          <p>Converte faturas de cartão em planilha categorizada localmente no navegador, sem envio de arquivos.</p>
+        </div>
+        <span class="link-label">Acessar ferramenta &rarr;</span>
+      </a>
+
+      <!-- Projeto 2 -->
+      <a class="card" href="./simulador/">
+        <div>
+          <span class="badge">Planejamento</span>
+          <h2>Simulador de Alocação</h2>
+          <p>Projeção de cenários e acompanhamento de indicadores financeiros em interface interativa.</p>
+        </div>
+        <span class="link-label">Acessar ferramenta &rarr;</span>
+      </a>
+
+      <!-- Projeto 3 (copie este bloco para adicionar novos) -->
+      <a class="card" href="./novo-projeto/">
+        <div>
+          <span class="badge">Utilitário</span>
+          <h2>Próximo Projeto</h2>
+          <p>Descrição curta do que a ferramenta resolve e para quem ela é útil.</p>
+        </div>
+        <span class="link-label">Acessar ferramenta &rarr;</span>
+      </a>
+    </main>
+
+    <footer>
+      <span>Contato: <a href="mailto:contato@bens2i.com">contato@bens2i.com</a></span>
+      <span><a href="https://github.com/bens2i" target="_blank" rel="noopener">GitHub</a></span>
+    </footer>
+  </div>
+</body>
+</html>

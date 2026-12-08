@@ -274,20 +274,22 @@
       submitButton.textContent = "Enviando...";
 
       try {
+        const formData = new FormData();
+        formData.append("name", payload.name);
+        formData.append("email", payload.email);
+        formData.append("phone", payload.phone);
+        formData.append("interest", payload.interest);
+        formData.append("message", payload.message);
+        formData.append("_subject", `[bens2i] ${payload.interest}`);
+        formData.append("_captcha", "false");
+        formData.append("_template", "table");
+
         const response = await fetch(FORMSUBMIT_ENDPOINT, {
           method: "POST",
           headers: {
-            "Content-Type": "application/json",
             Accept: "application/json"
           },
-          body: JSON.stringify({
-            name: payload.name,
-            email: payload.email,
-            phone: payload.phone,
-            interest: payload.interest,
-            message: payload.message,
-            _subject: `[bens2i] ${payload.interest}`
-          })
+          body: formData
         });
 
         let result = null;
@@ -301,21 +303,30 @@
           result && (result.success === false || result.success === "false");
 
         if (!response.ok || isExplicitFailure) {
-          throw new Error("Falha ao enviar o formulário.");
+          const serverMsg =
+            result && typeof result.message === "string" ? result.message : "";
+          const err = new Error(serverMsg || "Falha ao enviar o formulário.");
+          err.serverMessage = serverMsg;
+          throw err;
         }
 
         showFormStatus(
           statusBox,
           "success",
-          "Mensagem enviada com sucesso! Retornaremos o contato em breve pelo e-mail informado."
+          "Mensagem enviada com sucesso! Retornaremos o contato em breve pelo e-mail ou celular informado."
         );
         form.reset();
       } catch (error) {
-        showFormStatus(
-          statusBox,
-          "error",
-          "Não foi possível concluir o envio automático agora. Você pode enviar sua mensagem diretamente pelo seu aplicativo de e-mail ou copiar nosso endereço abaixo."
-        );
+        const serverMsg =
+          error && typeof error.serverMessage === "string"
+            ? error.serverMessage.toLowerCase()
+            : "";
+
+        const friendlyError = serverMsg.includes("activation")
+          ? "O formulário aguarda a confirmação inicial (e-mail de ativação enviado pelo FormSubmit). Enquanto isso, você pode enviar sua mensagem diretamente para contato@bens2i.com abaixo."
+          : "Não foi possível concluir o envio automático agora. Você pode enviar sua mensagem diretamente pelo seu aplicativo de e-mail ou copiar nosso endereço abaixo.";
+
+        showFormStatus(statusBox, "error", friendlyError);
 
         if (fallbackMailto) {
           fallbackMailto.setAttribute("href", buildMailtoHref(payload));

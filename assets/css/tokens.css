@@ -1,1 +1,98 @@
-/* Tokens de design - bens2i */
+/* ==========================================================================
+   bens2i — Tokens de Design (Paleta Minimalista Pastel: Claro e Escuro)
+   ========================================================================== */
+
+:root {
+  /* Superficies e bordas (Modo Claro) */
+  --bg-primary: #FAF9F6;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F3F1EC;
+  --border-subtle: #E5E2DA;
+  --header-bg: rgba(250, 249, 246, 0.88);
+
+  /* Tipografia (Modo Claro) */
+  --text-primary: #181A1B;
+  --text-secondary: #525860;
+
+  /* Destaque principal (Modo Claro) */
+  --accent-primary: #2E5A4C;
+  --accent-primary-hover: #224439;
+  --accent-on-primary: #FFFFFF;
+
+  /* Tons pastel (Modo Claro) */
+  --pastel-sage-bg: #E6F0EC;
+  --pastel-sage-text: #1E3B2F;
+  --pastel-lavender-bg: #ECEAF7;
+  --pastel-lavender-text: #2C2747;
+  --pastel-sand-bg: #F6EDE5;
+  --pastel-sand-text: #473023;
+  --pastel-sky-bg: #E6EFF6;
+  --pastel-sky-text: #1F3647;
+
+  /* Feedback e estados (Modo Claro) */
+  --status-success-bg: #E6F0EC;
+  --status-success-text: #1E3B2F;
+  --status-success-border: #C3DDD3;
+  --status-error-bg: #FBECEB;
+  --status-error-text: #7A231E;
+  --status-error-border: #EFC7C4;
+  --focus-ring: rgba(46, 90, 76, 0.32);
+
+  /* Sombras (Modo Claro) */
+  --shadow-sm: 0 1px 2px rgba(24, 26, 27, 0.04);
+  --shadow-md: 0 10px 28px rgba(24, 26, 27, 0.06);
+
+  /* Tipografia estrutural */
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Layout, raios e transicoes */
+  --container-max: 1120px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+  --transition-fast: 160ms ease;
+  --transition-base: 220ms ease;
+}
+
+[data-theme="dark"] {
+  /* Superficies e bordas (Modo Escuro) */
+  --bg-primary: #121417;
+  --bg-surface: #1A1D22;
+  --bg-subtle: #16191D;
+  --border-subtle: #2A2F37;
+  --header-bg: rgba(18, 20, 23, 0.88);
+
+  /* Tipografia (Modo Escuro) */
+  --text-primary: #F1F3F5;
+  --text-secondary: #9CA3AF;
+
+  /* Destaque principal (Modo Escuro) */
+  --accent-primary: #95C9B6;
+  --accent-primary-hover: #ABD7C7;
+  --accent-on-primary: #0F211B;
+
+  /* Tons pastel (Modo Escuro) */
+  --pastel-sage-bg: #1D2D27;
+  --pastel-sage-text: #A7D3C2;
+  --pastel-lavender-bg: #232134;
+  --pastel-lavender-text: #C5C0F0;
+  --pastel-sand-bg: #2E241E;
+  --pastel-sand-text: #E6C3B0;
+  --pastel-sky-bg: #1D2832;
+  --pastel-sky-text: #A8CAE3;
+
+  /* Feedback e estados (Modo Escuro) */
+  --status-success-bg: #1D2D27;
+  --status-success-text: #A7D3C2;
+  --status-success-border: #2E4A3F;
+  --status-error-bg: #321E1E;
+  --status-error-text: #F2B8B5;
+  --status-error-border: #5A3232;
+  --focus-ring: rgba(149, 201, 182, 0.38);
+
+  /* Sombras (Modo Escuro) */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.35);
+}

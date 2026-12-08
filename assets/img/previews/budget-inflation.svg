@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Prévia visual do Budget &amp; Inflation">
+  <rect width="640" height="360" fill="#F6EDE5"/>
+  <rect x="28" y="24" width="584" height="312" rx="14" fill="#FFFFFF" stroke="#E5D5C8" stroke-width="1.5"/>
+  <rect x="28" y="24" width="584" height="36" rx="14" fill="#FBF7F3"/>
+  <rect x="28" y="46" width="584" height="14" fill="#FBF7F3"/>
+  <line x1="28" y1="60" x2="612" y2="60" stroke="#EFE4DB" stroke-width="1"/>
+  <circle cx="48" cy="42" r="4.5" fill="#E5D5C8"/>
+  <circle cx="64" cy="42" r="4.5" fill="#E5D5C8"/>
+  <circle cx="80" cy="42" r="4.5" fill="#E5D5C8"/>
+  <rect x="220" y="33" width="200" height="18" rx="9" fill="#F6EDE5"/>
+  <text x="320" y="45" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10" fill="#473023">budget_infl</text>
+
+  <!-- Coluna esquerda: categorias do orcamento -->
+  <rect x="52" y="78" width="218" height="236" rx="12" fill="#FAF9F6" stroke="#E5E2DA" stroke-width="1"/>
+  <text x="68" y="102" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#181A1B">Orçamento Mensal</text>
+
+  <text x="68" y="132" font-family="system-ui, sans-serif" font-size="10" fill="#525860">Essenciais</text>
+  <text x="254" y="132" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" font-weight="600" fill="#181A1B">52%</text>
+  <rect x="68" y="140" width="186" height="8" rx="4" fill="#E5E2DA"/>
+  <rect x="68" y="140" width="98" height="8" rx="4" fill="#2E5A4C"/>
+
+  <text x="68" y="178" font-family="system-ui, sans-serif" font-size="10" fill="#525860">Aportes &amp; Reserva</text>
+  <text x="254" y="178" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" font-weight="600" fill="#181A1B">28%</text>
+  <rect x="68" y="186" width="186" height="8" rx="4" fill="#E5E2DA"/>
+  <rect x="68" y="186" width="54" height="8" rx="4" fill="#7A70B5"/>
+
+  <text x="68" y="224" font-family="system-ui, sans-serif" font-size="10" fill="#525860">Estilo de Vida</text>
+  <text x="254" y="224" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" font-weight="600" fill="#181A1B">20%</text>
+  <rect x="68" y="232" width="186" height="8" rx="4" fill="#E5E2DA"/>
+  <rect x="68" y="232" width="38" height="8" rx="4" fill="#C9936B"/>
+
+  <rect x="68" y="264" width="186" height="32" rx="8" fill="#F6EDE5"/>
+  <text x="161" y="284" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="600" fill="#473023">Inflação proj.: 4,5% a.a.</text>
+
+  <!-- Coluna direita: impacto da inflacao -->
+  <rect x="286" y="78" width="302" height="236" rx="12" fill="#FFFFFF" stroke="#E5E2DA" stroke-width="1"/>
+  <text x="304" y="102" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#181A1B">Nominal vs. Poder de Compra</text>
+  <circle cx="310" cy="122" r="4" fill="#2E5A4C"/>
+  <text x="320" y="125" font-family="system-ui, sans-serif" font-size="9.5" fill="#525860">Valor Nominal</text>
+  <circle cx="412" cy="122" r="4" fill="#C97B56"/>
+  <text x="422" y="125" font-family="system-ui, sans-serif" font-size="9.5" fill="#525860">Ajustado (IPCA)</text>
+
+  <line x1="304" y1="284" x2="570" y2="284" stroke="#E5E2DA" stroke-width="1"/>
+  <line x1="304" y1="234" x2="570" y2="234" stroke="#F0EEE9" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="304" y1="184" x2="570" y2="184" stroke="#F0EEE9" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Linha nominal -->
+  <path d="M304 268 C370 250, 445 212, 568 152" fill="none" stroke="#2E5A4C" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Linha real ajustada -->
+  <path d="M304 268 C370 256, 445 232, 568 202" fill="none" stroke="#C97B56" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round"/>
+
+  <circle cx="568" cy="152" r="4.5" fill="#2E5A4C"/>
+  <circle cx="568" cy="202" r="4.5" fill="#C97B56"/>
+</svg>

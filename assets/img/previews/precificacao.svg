@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Prévia visual de Precificação e Margem">
+  <rect width="640" height="360" fill="#ECEAF7"/>
+  <rect x="28" y="24" width="584" height="312" rx="14" fill="#FFFFFF" stroke="#D5D1EC" stroke-width="1.5"/>
+  <rect x="28" y="24" width="584" height="36" rx="14" fill="#F8F7FC"/>
+  <rect x="28" y="46" width="584" height="14" fill="#F8F7FC"/>
+  <line x1="28" y1="60" x2="612" y2="60" stroke="#E5E2F2" stroke-width="1"/>
+  <circle cx="48" cy="42" r="4.5" fill="#D5D1EC"/>
+  <circle cx="64" cy="42" r="4.5" fill="#D5D1EC"/>
+  <circle cx="80" cy="42" r="4.5" fill="#D5D1EC"/>
+  <rect x="200" y="33" width="240" height="18" rx="9" fill="#ECEAF7"/>
+  <text x="320" y="45" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10" fill="#2C2747">Calc_Precifica_Produto</text>
+
+  <!-- Coluna esquerda: parametros -->
+  <rect x="52" y="78" width="244" height="236" rx="12" fill="#FAF9F6" stroke="#E5E2DA" stroke-width="1"/>
+  <text x="68" y="102" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#181A1B">Composição do Preço</text>
+
+  <text x="68" y="130" font-family="system-ui, sans-serif" font-size="10" fill="#525860">Custo Unitário</text>
+  <text x="278" y="130" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" font-weight="600" fill="#181A1B">R$ 82,00</text>
+  <rect x="68" y="138" width="210" height="7" rx="3.5" fill="#E5E2DA"/>
+  <rect x="68" y="138" width="128" height="7" rx="3.5" fill="#2E5A4C"/>
+
+  <text x="68" y="174" font-family="system-ui, sans-serif" font-size="10" fill="#525860">Impostos e Tributos</text>
+  <text x="278" y="174" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" font-weight="600" fill="#181A1B">14,5%</text>
+  <rect x="68" y="182" width="210" height="7" rx="3.5" fill="#E5E2DA"/>
+  <rect x="68" y="182" width="76" height="7" rx="3.5" fill="#6F63A8"/>
+
+  <text x="68" y="218" font-family="system-ui, sans-serif" font-size="10" fill="#525860">Taxas e Comissões</text>
+  <text x="278" y="218" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" font-weight="600" fill="#181A1B">9,2%</text>
+  <rect x="68" y="226" width="210" height="7" rx="3.5" fill="#E5E2DA"/>
+  <rect x="68" y="226" width="54" height="7" rx="3.5" fill="#B58363"/>
+
+  <text x="68" y="262" font-family="system-ui, sans-serif" font-size="10" fill="#525860">Margem Líquida Alvo</text>
+  <text x="278" y="262" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" font-weight="600" fill="#2E5A4C">32,4%</text>
+  <rect x="68" y="270" width="210" height="7" rx="3.5" fill="#E5E2DA"/>
+  <rect x="68" y="270" width="144" height="7" rx="3.5" fill="#2E5A4C"/>
+  <circle cx="212" cy="273.5" r="6" fill="#FFFFFF" stroke="#2E5A4C" stroke-width="2.5"/>
+
+  <!-- Coluna direita: preco ideal e grafico -->
+  <rect x="314" y="78" width="274" height="84" rx="12" fill="#ECEAF7"/>
+  <text x="332" y="102" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#2C2747">PREÇO SUGERIDO</text>
+  <text x="332" y="138" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#181A1B">R$ 189,90</text>
+  <rect x="492" y="112" width="80" height="26" rx="13" fill="#FFFFFF"/>
+  <text x="532" y="129" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#2E5A4C">+32,4%</text>
+
+  <!-- Grafico ponto de equilibrio -->
+  <rect x="314" y="176" width="274" height="138" rx="12" fill="#FFFFFF" stroke="#E5E2DA" stroke-width="1"/>
+  <text x="332" y="198" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#181A1B">Ponto de Equilíbrio</text>
+  <text x="572" y="198" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#525860">142 un/mês</text>
+
+  <line x1="332" y1="292" x2="572" y2="292" stroke="#E5E2DA" stroke-width="1"/>
+  <line x1="332" y1="256" x2="572" y2="256" stroke="#F0EEE9" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="332" y1="220" x2="572" y2="220" stroke="#F0EEE9" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Linha custo total -->
+  <path d="M332 272 L568 232" fill="none" stroke="#8C82BF" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Linha receita -->
+  <path d="M332 292 L568 210" fill="none" stroke="#2E5A4C" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Ponto de intersecao -->
+  <circle cx="445" cy="253" r="5.5" fill="#2E5A4C" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="445" y1="258" x2="445" y2="292" stroke="#2E5A4C" stroke-width="1.2" stroke-dasharray="3 3"/>
+</svg>

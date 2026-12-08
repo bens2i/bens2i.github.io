@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Prévia visual do Resource Allocation Brasil">
+  <rect width="640" height="360" fill="#E6F0EC"/>
+  <rect x="28" y="24" width="584" height="312" rx="14" fill="#FFFFFF" stroke="#C9DCD4" stroke-width="1.5"/>
+  <rect x="28" y="24" width="584" height="36" rx="14" fill="#F6FAF8"/>
+  <rect x="28" y="46" width="584" height="14" fill="#F6FAF8"/>
+  <line x1="28" y1="60" x2="612" y2="60" stroke="#E2ECE7" stroke-width="1"/>
+  <circle cx="48" cy="42" r="4.5" fill="#D5E3DD"/>
+  <circle cx="64" cy="42" r="4.5" fill="#D5E3DD"/>
+  <circle cx="80" cy="42" r="4.5" fill="#D5E3DD"/>
+  <rect x="196" y="33" width="248" height="18" rx="9" fill="#E6F0EC"/>
+  <text x="320" y="45" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10" fill="#1E3B2F">Resource_Allocation • Brasil</text>
+
+  <!-- Donut esquerdo -->
+  <rect x="52" y="78" width="224" height="236" rx="12" fill="#FAF9F6" stroke="#E5E2DA" stroke-width="1"/>
+  <text x="68" y="102" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#181A1B">Alocação de Ativos (BR)</text>
+
+  <circle cx="164" cy="186" r="54" fill="none" stroke="#E5E2DA" stroke-width="20"/>
+  <circle cx="164" cy="186" r="54" fill="none" stroke="#2E5A4C" stroke-width="20" stroke-dasharray="135 340" stroke-dashoffset="0"/>
+  <circle cx="164" cy="186" r="54" fill="none" stroke="#7A70B5" stroke-width="20" stroke-dasharray="95 340" stroke-dashoffset="-135"/>
+  <circle cx="164" cy="186" r="54" fill="none" stroke="#C9936B" stroke-width="20" stroke-dasharray="65 340" stroke-dashoffset="-230"/>
+  <circle cx="164" cy="186" r="54" fill="none" stroke="#5E98C2" stroke-width="20" stroke-dasharray="45 340" stroke-dashoffset="-295"/>
+  <text x="164" y="182" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#181A1B">IPCA+6%</text>
+  <text x="164" y="198" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#525860">Retorno real</text>
+
+  <circle cx="76" cy="272" r="4" fill="#2E5A4C"/>
+  <text x="86" y="275" font-family="system-ui, sans-serif" font-size="9.5" fill="#525860">Renda Fixa</text>
+  <circle cx="168" cy="272" r="4" fill="#7A70B5"/>
+  <text x="178" y="275" font-family="system-ui, sans-serif" font-size="9.5" fill="#525860">Ações BR</text>
+  <circle cx="76" cy="292" r="4" fill="#C9936B"/>
+  <text x="86" y="295" font-family="system-ui, sans-serif" font-size="9.5" fill="#525860">FIIs</text>
+  <circle cx="168" cy="292" r="4" fill="#5E98C2"/>
+  <text x="178" y="295" font-family="system-ui, sans-serif" font-size="9.5" fill="#525860">Exterior</text>
+
+  <!-- Evolucao patrimonial direita -->
+  <rect x="292" y="78" width="296" height="236" rx="12" fill="#FFFFFF" stroke="#E5E2DA" stroke-width="1"/>
+  <text x="310" y="102" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#181A1B">Evolução &amp; Independência Financeira</text>
+  <rect x="310" y="114" width="114" height="22" rx="11" fill="#E6F0EC"/>
+  <text x="367" y="129" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#1E3B2F">Meta atingida</text>
+
+  <line x1="310" y1="286" x2="570" y2="286" stroke="#E5E2DA" stroke-width="1"/>
+  <line x1="310" y1="186" x2="570" y2="186" stroke="#2E5A4C" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="570" y="180" text-anchor="end" font-family="ui-monospace, monospace" font-size="9" fill="#2E5A4C">Meta IF</text>
+
+  <path d="M310 282 C365 272, 415 248, 465 212 C505 184, 535 162, 570 144 L570 286 L310 286 Z" fill="#E6F0EC" fill-opacity="0.75"/>
+  <path d="M310 282 C365 272, 415 248, 465 212 C505 184, 535 162, 570 144" fill="none" stroke="#2E5A4C" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="502" cy="186" r="5" fill="#2E5A4C" stroke="#FFFFFF" stroke-width="2"/>
+</svg>

@@ -21,6 +21,14 @@ REQUIRED_FILES = [
     "assets/js/app.js",
     "assets/img/favicon.svg",
     "assets/img/og-cover.svg",
+    "assets/img/previews/leitor-xml.svg",
+    "assets/img/previews/precificacao.svg",
+    "assets/img/previews/fluxo-caixa.svg",
+    "assets/img/previews/estoque.svg",
+    "assets/img/previews/rain-forecast.svg",
+    "assets/img/previews/allocation-br.svg",
+    "assets/img/previews/allocation-us.svg",
+    "assets/img/previews/budget-inflation.svg",
 ]
 
 OFFICIAL_URLS = [
@@ -165,7 +173,19 @@ def check_cname_robots_sitemap(errors: list[str]) -> None:
             if priority is None or (priority.text or "").strip() != "1.0":
                 errors.append("sitemap.xml deve conter <priority>1.0</priority>")
 
-    for svg_rel in ("assets/img/favicon.svg", "assets/img/og-cover.svg"):
+    svg_files = [
+        "assets/img/favicon.svg",
+        "assets/img/og-cover.svg",
+        "assets/img/previews/leitor-xml.svg",
+        "assets/img/previews/precificacao.svg",
+        "assets/img/previews/fluxo-caixa.svg",
+        "assets/img/previews/estoque.svg",
+        "assets/img/previews/rain-forecast.svg",
+        "assets/img/previews/allocation-br.svg",
+        "assets/img/previews/allocation-us.svg",
+        "assets/img/previews/budget-inflation.svg",
+    ]
+    for svg_rel in svg_files:
         svg_path = ROOT / svg_rel
         if svg_path.is_file():
             svg_text = read_utf8_no_bom(svg_path, errors)
@@ -190,10 +210,15 @@ def check_index_html(errors: list[str]) -> None:
         'property="og:url" content="https://www.bens2i.com/"',
         'property="og:image" content="./assets/img/og-cover.svg"',
         'name="twitter:card" content="summary_large_image"',
+        'id="phone"',
+        'https://bens2i.goatcounter.com/count',
     ]
     for snippet in required_snippets:
         if snippet not in html:
             errors.append(f"index.html ausente de trecho obrigatorio: {snippet}")
+
+    if "benjibenisi2@gmail.com" in html:
+        errors.append("E-mail pessoal nao deve ficar exposto em index.html (use contato@bens2i.com)")
 
     # Validacao de JSON-LD
     jsonld_match = re.search(
@@ -217,8 +242,8 @@ def check_index_html(errors: list[str]) -> None:
                 errors.append("JSON-LD deve ter @type igual a 'ProfessionalService'")
             if data.get("url") != "https://www.bens2i.com/":
                 errors.append("JSON-LD deve ter url igual a 'https://www.bens2i.com/'")
-            if data.get("email") != "benjibenisi2@gmail.com":
-                errors.append("JSON-LD deve conter email 'benjibenisi2@gmail.com'")
+            if data.get("email") != "contato@bens2i.com":
+                errors.append("JSON-LD deve conter email mascarado 'contato@bens2i.com'")
 
     # Proibicao de caminhos internos absolutos (/...)
     abs_paths = re.findall(r'''(?:href|src)\s*=\s*["'](/[^"']*)["']''', html, flags=re.IGNORECASE)
@@ -274,6 +299,8 @@ def check_js(errors: list[str]) -> None:
         "portfolio_theme",
         "data-demo-title",
         "https://formsubmit.co/ajax/benjibenisi2@gmail.com",
+        "contato@bens2i.com",
+        "phone",
         "mailto:",
         "Enviando...",
         "finally",

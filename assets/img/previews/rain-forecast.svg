@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Prévia visual do Rain Forecast">
+  <rect width="640" height="360" fill="#E6EFF6"/>
+  <rect x="28" y="24" width="584" height="312" rx="14" fill="#FFFFFF" stroke="#C8DBEA" stroke-width="1.5"/>
+  <rect x="28" y="24" width="584" height="36" rx="14" fill="#F5F9FC"/>
+  <rect x="28" y="46" width="584" height="14" fill="#F5F9FC"/>
+  <line x1="28" y1="60" x2="612" y2="60" stroke="#DFECF5" stroke-width="1"/>
+  <circle cx="48" cy="42" r="4.5" fill="#C8DBEA"/>
+  <circle cx="64" cy="42" r="4.5" fill="#C8DBEA"/>
+  <circle cx="80" cy="42" r="4.5" fill="#C8DBEA"/>
+  <rect x="220" y="33" width="200" height="18" rx="9" fill="#E6EFF6"/>
+  <text x="320" y="45" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10" fill="#1F3647">rain_forecast</text>
+
+  <!-- Cabecalho meteorologico -->
+  <rect x="52" y="76" width="536" height="62" rx="12" fill="#F5F9FC" stroke="#DFECF5" stroke-width="1"/>
+  <circle cx="86" cy="107" r="16" fill="#E6EFF6"/>
+  <path d="M86 97 C86 97, 94 106, 94 111 A8 8 0 1 1 78 111 C78 106, 86 97, 86 97 Z" fill="#3B7AA6"/>
+  <text x="116" y="102" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#181A1B">Previsão Pluviométrica • 7 dias</text>
+  <text x="116" y="121" font-family="system-ui, sans-serif" font-size="10.5" fill="#525860">Acumulado estimado e probabilidade diária</text>
+  <rect x="468" y="92" width="102" height="30" rx="10" fill="#E6EFF6"/>
+  <text x="519" y="111" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#1F3647">42,6 mm</text>
+
+  <!-- Grafico de barras de chuva -->
+  <rect x="52" y="152" width="536" height="164" rx="12" fill="#FAF9F6" stroke="#E5E2DA" stroke-width="1"/>
+  <line x1="76" y1="280" x2="564" y2="280" stroke="#DDD8CF" stroke-width="1"/>
+  <line x1="76" y1="236" x2="564" y2="236" stroke="#ECE9E2" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="76" y1="192" x2="564" y2="192" stroke="#ECE9E2" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <rect x="94" y="246" width="38" height="34" rx="6" fill="#A8CAE3"/>
+  <text x="113" y="298" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#525860">Seg</text>
+
+  <rect x="162" y="210" width="38" height="70" rx="6" fill="#5E98C2"/>
+  <text x="181" y="298" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#525860">Ter</text>
+
+  <rect x="230" y="182" width="38" height="98" rx="6" fill="#2F6A96"/>
+  <text x="249" y="298" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#525860">Qua</text>
+
+  <rect x="298" y="224" width="38" height="56" rx="6" fill="#5E98C2"/>
+  <text x="317" y="298" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#525860">Qui</text>
+
+  <rect x="366" y="258" width="38" height="22" rx="6" fill="#C4DCF0"/>
+  <text x="385" y="298" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#525860">Sex</text>
+
+  <rect x="434" y="232" width="38" height="48" rx="6" fill="#7FB1D6"/>
+  <text x="453" y="298" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#525860">Sáb</text>
+
+  <rect x="502" y="264" width="38" height="16" rx="6" fill="#C4DCF0"/>
+  <text x="521" y="298" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#525860">Dom</text>
+
+  <!-- Curva de probabilidade -->
+  <path d="M113 236 L181 200 L249 174 L317 212 L385 246 L453 220 L521 252" fill="none" stroke="#1F3647" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="249" cy="174" r="4.5" fill="#1F3647" stroke="#FFFFFF" stroke-width="1.5"/>
+</svg>

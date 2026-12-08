@@ -5,7 +5,7 @@
 (function () {
   "use strict";
 
-  const CONTACT_EMAIL = "benjibenisi2@gmail.com";
+  const CONTACT_EMAIL = "contato@bens2i.com";
   const FORMSUBMIT_ENDPOINT = "https://formsubmit.co/ajax/benjibenisi2@gmail.com";
   const THEME_STORAGE_KEY = "portfolio_theme";
 
@@ -183,6 +183,7 @@
     const bodyLines = [
       `Nome: ${payload.name}`,
       `E-mail: ${payload.email}`,
+      `Celular: ${payload.phone}`,
       `Assunto / Ferramenta: ${payload.interest}`,
       "",
       "Mensagem:",
@@ -222,26 +223,30 @@
 
       const nameField = document.getElementById("name");
       const emailField = document.getElementById("email");
+      const phoneField = document.getElementById("phone");
       const interestField = document.getElementById("interest");
       const messageField = document.getElementById("message");
 
       const payload = {
         name: nameField ? nameField.value.trim() : "",
         email: emailField ? emailField.value.trim() : "",
+        phone: phoneField ? phoneField.value.trim() : "",
         interest: interestField ? interestField.value.trim() : "Outro cenário",
         message: messageField ? messageField.value.trim() : ""
       };
 
-      if (!payload.name || !payload.email || !payload.message) {
+      if (!payload.name || !payload.email || !payload.phone || !payload.message) {
         showFormStatus(
           statusBox,
           "error",
-          "Por favor, preencha nome, e-mail e mensagem antes de enviar."
+          "Por favor, preencha nome, e-mail, celular e mensagem antes de enviar."
         );
         if (!payload.name && nameField) {
           nameField.focus();
         } else if (!payload.email && emailField) {
           emailField.focus();
+        } else if (!payload.phone && phoneField) {
+          phoneField.focus();
         } else if (!payload.message && messageField) {
           messageField.focus();
         }
@@ -278,6 +283,7 @@
           body: JSON.stringify({
             name: payload.name,
             email: payload.email,
+            phone: payload.phone,
             interest: payload.interest,
             message: payload.message,
             _subject: `[bens2i] ${payload.interest}`

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Prévia visual do Leitor de XML de NF-e">
+  <rect width="640" height="360" fill="#E6F0EC"/>
+  <!-- Janela -->
+  <rect x="28" y="24" width="584" height="312" rx="14" fill="#FFFFFF" stroke="#C9DCD4" stroke-width="1.5"/>
+  <!-- Barra superior -->
+  <rect x="28" y="24" width="584" height="36" rx="14" fill="#F6FAF8"/>
+  <rect x="28" y="46" width="584" height="14" fill="#F6FAF8"/>
+  <line x1="28" y1="60" x2="612" y2="60" stroke="#E2ECE7" stroke-width="1"/>
+  <circle cx="48" cy="42" r="4.5" fill="#D5E3DD"/>
+  <circle cx="64" cy="42" r="4.5" fill="#D5E3DD"/>
+  <circle cx="80" cy="42" r="4.5" fill="#D5E3DD"/>
+  <rect x="210" y="33" width="220" height="18" rx="9" fill="#E6F0EC"/>
+  <text x="320" y="45" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10" fill="#1E3B2F">leitor_xml_demo • NF-e 4.0</text>
+
+  <!-- Cabecalho interno -->
+  <rect x="52" y="76" width="218" height="28" rx="8" fill="#E6F0EC"/>
+  <text x="66" y="94" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" font-weight="600" fill="#1E3B2F">NFe_352604...001.xml</text>
+  <rect x="498" y="76" width="90" height="28" rx="8" fill="#2E5A4C"/>
+  <text x="543" y="94" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Validada</text>
+
+  <!-- KPIs -->
+  <rect x="52" y="118" width="170" height="62" rx="10" fill="#FAF9F6" stroke="#E5E2DA" stroke-width="1"/>
+  <text x="66" y="138" font-family="system-ui, sans-serif" font-size="10" fill="#525860">Valor Total da Nota</text>
+  <text x="66" y="164" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#181A1B">R$ 48.920,00</text>
+
+  <rect x="235" y="118" width="170" height="62" rx="10" fill="#FAF9F6" stroke="#E5E2DA" stroke-width="1"/>
+  <text x="249" y="138" font-family="system-ui, sans-serif" font-size="10" fill="#525860">Impostos (ICMS + IPI)</text>
+  <text x="249" y="164" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#2E5A4C">R$ 8.410,50</text>
+
+  <rect x="418" y="118" width="170" height="62" rx="10" fill="#FAF9F6" stroke="#E5E2DA" stroke-width="1"/>
+  <text x="432" y="138" font-family="system-ui, sans-serif" font-size="10" fill="#525860">Duplicatas / Parcelas</text>
+  <text x="432" y="164" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#181A1B">3 vencimentos</text>
+
+  <!-- Tabela de itens -->
+  <rect x="52" y="196" width="536" height="122" rx="10" fill="#FFFFFF" stroke="#E5E2DA" stroke-width="1"/>
+  <rect x="52" y="196" width="536" height="28" rx="10" fill="#F3F1EC"/>
+  <rect x="52" y="214" width="536" height="10" fill="#F3F1EC"/>
+  <text x="68" y="214" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#525860">ITEM / PRODUTO</text>
+  <text x="292" y="214" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#525860">NCM</text>
+  <text x="386" y="214" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#525860">IMPOSTO</text>
+  <text x="498" y="214" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#525860">TOTAL</text>
+
+  <line x1="52" y1="255" x2="588" y2="255" stroke="#EFECE6" stroke-width="1"/>
+  <line x1="52" y1="286" x2="588" y2="286" stroke="#EFECE6" stroke-width="1"/>
+
+  <text x="68" y="244" font-family="system-ui, sans-serif" font-size="11" font-weight="500" fill="#181A1B">Componente Industrial A-12</text>
+  <text x="292" y="244" font-family="ui-monospace, monospace" font-size="10" fill="#525860">8481.80</text>
+  <rect x="386" y="232" width="66" height="18" rx="9" fill="#E6F0EC"/>
+  <text x="419" y="244" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#1E3B2F">18% ICMS</text>
+  <text x="498" y="244" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#181A1B">R$ 24.400</text>
+
+  <text x="68" y="275" font-family="system-ui, sans-serif" font-size="11" font-weight="500" fill="#181A1B">Conjunto Hidráulico B-08</text>
+  <text x="292" y="275" font-family="ui-monospace, monospace" font-size="10" fill="#525860">8412.21</text>
+  <rect x="386" y="263" width="66" height="18" rx="9" fill="#ECEAF7"/>
+  <text x="419" y="275" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#2C2747">12% ICMS</text>
+  <text x="498" y="275" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#181A1B">R$ 15.820</text>
+
+  <text x="68" y="306" font-family="system-ui, sans-serif" font-size="11" font-weight="500" fill="#181A1B">Kit Vedação e Conexões</text>
+  <text x="292" y="306" font-family="ui-monospace, monospace" font-size="10" fill="#525860">4016.93</text>
+  <rect x="386" y="294" width="66" height="18" rx="9" fill="#F6EDE5"/>
+  <text x="419" y="306" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#473023">5% IPI</text>
+  <text x="498" y="306" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#181A1B">R$ 8.700</text>
+</svg>

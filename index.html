@@ -2,8 +2,593 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>bens2i</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>bens2i | Ferramentas Web Sob Medida e Consultoria de Processos</title>
+  <meta name="description" content="Desenvolvemos ferramentas web sob medida para empresas de todo o Brasil e região de Indaiatuba e Campinas-SP. Automatize rotinas, organize dados e substitua planilhas manuais.">
+  <link rel="canonical" href="https://www.bens2i.com/">
+  <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://www.bens2i.com/">
+  <meta property="og:title" content="bens2i | Ferramentas Web Sob Medida e Consultoria de Processos">
+  <meta property="og:description" content="Desenvolvemos ferramentas web sob medida para empresas de todo o Brasil e região de Indaiatuba e Campinas-SP. Automatize rotinas, organize dados e substitua planilhas manuais.">
+  <meta property="og:image" content="./assets/img/og-cover.svg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="bens2i | Ferramentas Web Sob Medida e Consultoria de Processos">
+  <meta name="twitter:description" content="Desenvolvemos ferramentas web sob medida para empresas de todo o Brasil e região de Indaiatuba e Campinas-SP. Automatize rotinas, organize dados e substitua planilhas manuais.">
+  <meta name="twitter:image" content="./assets/img/og-cover.svg">
+
+  <!-- Inicializacao imediata de tema (evita flash branco) -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("portfolio_theme");
+        var resolvedTheme = savedTheme === "dark" || savedTheme === "light"
+          ? savedTheme
+          : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", resolvedTheme);
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+
+  <!-- Tipografia -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Folhas de estilo (caminhos estritamente relativos) -->
+  <link rel="stylesheet" href="./assets/css/tokens.css">
+  <link rel="stylesheet" href="./assets/css/main.css">
+
+  <!-- Dados estruturados Schema.org (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "bens2i",
+      "url": "https://www.bens2i.com/",
+      "email": "benjibenisi2@gmail.com",
+      "description": "Desenvolvemos ferramentas web sob medida para empresas de todo o Brasil e região de Indaiatuba e Campinas-SP. Automatize rotinas, organize dados e substitua planilhas manuais.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Indaiatuba",
+        "addressRegion": "SP",
+        "addressCountry": "BR"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Brasil"
+        },
+        {
+          "@type": "City",
+          "name": "Indaiatuba"
+        },
+        {
+          "@type": "City",
+          "name": "Campinas"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Serviços e Ferramentas Demonstrativas",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Projetos pontuais",
+              "description": "Para quando o problema já está claro. Construímos uma ferramenta específica para atender uma rotina ou necessidade imediata."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Revisão de processos",
+              "description": "Para quando é preciso olhar a operação como um todo, identificar onde o tempo está se perdendo e estruturar as ferramentas necessárias."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "SoftwareApplication",
+              "name": "Leitor de XML de NF-e",
+              "applicationCategory": "BusinessApplication",
+              "url": "https://bens2i.github.io/leitor_xml_demo/",
+              "description": "Leitura e organização automática de notas, itens, impostos e vencimentos."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "SoftwareApplication",
+              "name": "Precificação e Margem",
+              "applicationCategory": "BusinessApplication",
+              "url": "https://bens2i.github.io/Calc_Precifica_Produto/",
+              "description": "Cálculo real de custos, taxas, impostos e ponto de equilíbrio."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "SoftwareApplication",
+              "name": "Descasamento de Caixa",
+              "applicationCategory": "BusinessApplication",
+              "url": "https://bens2i.github.io/sim_fluxo_caixa/",
+              "description": "Visão prática do impacto entre prazos de compra e vendas parceladas."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "SoftwareApplication",
+              "name": "Controle de Estoque",
+              "applicationCategory": "BusinessApplication",
+              "url": "https://bens2i.github.io/sim_Cntrl_estoq/",
+              "description": "Sinalização de ponto de pedido com base no ritmo de vendas."
+            }
+          }
+        ]
+      }
+    }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <div class="header-top">
+          <a class="brand-link" href="#topo" aria-label="bens2i — Início">
+            <span class="brand-mark" aria-hidden="true">b2</span>
+            <span>bens2i</span>
+          </a>
+
+          <button
+            id="theme-toggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="Alternar tema claro e escuro"
+            title="Alternar tema"
+          >
+            <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5"/>
+              <line x1="12" y1="1" x2="12" y2="3"/>
+              <line x1="12" y1="21" x2="12" y2="23"/>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+              <line x1="1" y1="12" x2="3" y2="12"/>
+              <line x1="21" y1="12" x2="23" y2="12"/>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="nav-scroll">
+          <nav class="site-nav" aria-label="Navegação principal">
+            <a class="nav-link" href="#como-atuamos">Como atuamos</a>
+            <a class="nav-link" href="#demonstracoes">Demonstrações</a>
+            <a class="nav-link" href="#projetos-pessoais">Projetos Pessoais</a>
+            <a class="nav-link" href="#contato">Contato</a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- Topo (Hero) -->
+    <section id="topo" class="hero-section">
+      <div class="container">
+        <div class="hero-content">
+          <span class="section-eyebrow">Desenvolvimento sob medida &amp; consultoria de processos</span>
+          <h1 class="hero-title">Ferramentas sob medida para a rotina da sua empresa.</h1>
+          <p class="hero-subtitle">Desenvolvemos soluções simples e práticas para resolver gargalos operacionais, organizar dados e substituir processos manuais.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contato">Conversar sobre o meu cenário</a>
+            <a class="btn btn-secondary" href="#demonstracoes">Ver demonstrações</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como atuamos -->
+    <section id="como-atuamos" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title">Como atuamos</h2>
+        </header>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-body">
+              <span class="card-badge badge-sage">Escopo direto</span>
+              <h3 class="card-title">Projetos pontuais</h3>
+              <p class="card-text">Para quando o problema já está claro. Construímos uma ferramenta específica para atender uma rotina ou necessidade imediata.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <span class="card-badge badge-lavender">Diagnóstico e estrutura</span>
+              <h3 class="card-title">Revisão de processos</h3>
+              <p class="card-text">Para quando é preciso olhar a operação como um todo, identificar onde o tempo está se perdendo e estruturar as ferramentas necessárias.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="accompaniment-note" role="note">
+          <svg class="accompaniment-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+            <polyline points="22 4 12 14.01 9 11.01"/>
+          </svg>
+          <p>Após a entrega, o modelo de acompanhamento fica a seu critério: plano mensal de manutenção ou atendimento sob demanda.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Demonstracoes -->
+    <section id="demonstracoes" class="section section-subtle">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title">Demonstrações</h2>
+          <p class="section-subtitle">Alguns exemplos práticos que podem ser adaptados às regras e aos dados do seu negócio:</p>
+        </header>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-body">
+              <span class="card-badge badge-sage">Fiscal • NF-e</span>
+              <h3 class="card-title">Leitor de XML de NF-e</h3>
+              <p class="card-text">Leitura e organização automática de notas, itens, impostos e vencimentos.</p>
+            </div>
+            <div class="card-actions">
+              <a
+                class="btn btn-secondary"
+                href="https://bens2i.github.io/leitor_xml_demo/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Testar demonstração</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+              <button
+                class="btn btn-ghost"
+                type="button"
+                data-demo-title="Leitor de XML de NF-e"
+              >
+                Adaptar para minha empresa
+              </button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <span class="card-badge badge-lavender">Comercial • Margem</span>
+              <h3 class="card-title">Precificação e Margem</h3>
+              <p class="card-text">Cálculo real de custos, taxas, impostos e ponto de equilíbrio.</p>
+            </div>
+            <div class="card-actions">
+              <a
+                class="btn btn-secondary"
+                href="https://bens2i.github.io/Calc_Precifica_Produto/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Testar demonstração</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+              <button
+                class="btn btn-ghost"
+                type="button"
+                data-demo-title="Precificação e Margem"
+              >
+                Adaptar para minha empresa
+              </button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <span class="card-badge badge-sand">Financeiro • Caixa</span>
+              <h3 class="card-title">Descasamento de Caixa</h3>
+              <p class="card-text">Visão prática do impacto entre prazos de compra e vendas parceladas.</p>
+            </div>
+            <div class="card-actions">
+              <a
+                class="btn btn-secondary"
+                href="https://bens2i.github.io/sim_fluxo_caixa/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Testar demonstração</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+              <button
+                class="btn btn-ghost"
+                type="button"
+                data-demo-title="Descasamento de Caixa"
+              >
+                Adaptar para minha empresa
+              </button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <span class="card-badge badge-sky">Operações • Estoque</span>
+              <h3 class="card-title">Controle de Estoque</h3>
+              <p class="card-text">Sinalização de ponto de pedido com base no ritmo de vendas.</p>
+            </div>
+            <div class="card-actions">
+              <a
+                class="btn btn-secondary"
+                href="https://bens2i.github.io/sim_Cntrl_estoq/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Testar demonstração</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+              <button
+                class="btn btn-ghost"
+                type="button"
+                data-demo-title="Controle de Estoque"
+              >
+                Adaptar para minha empresa
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos Pessoais -->
+    <section id="projetos-pessoais" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title">Projetos Pessoais</h2>
+          <p class="section-subtitle">Ferramentas independentes desenvolvidas para estudos quantitativos, finanças pessoais e previsão.</p>
+        </header>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-body">
+              <span class="card-badge badge-sky">Previsão</span>
+              <h3 class="card-title">Rain Forecast</h3>
+              <p class="card-text">Visualização e acompanhamento de previsão pluviométrica.</p>
+            </div>
+            <div class="card-actions">
+              <a
+                class="btn btn-secondary"
+                href="https://bens2i.github.io/rain_forecast/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Abrir projeto</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <span class="card-badge badge-sage">Finanças • BR</span>
+              <h3 class="card-title">Resource Allocation (BR)</h3>
+              <p class="card-text">Simulador de alocação de ativos, retorno histórico e independência financeira no Brasil.</p>
+            </div>
+            <div class="card-actions">
+              <a
+                class="btn btn-secondary"
+                href="https://bens2i.github.io/Resource_Allocation/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Abrir projeto</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <span class="card-badge badge-lavender">Portfólio • US</span>
+              <h3 class="card-title">Resource Allocation (US)</h3>
+              <p class="card-text">Simulador de alocação de portfólio e métricas de risco para o mercado americano.</p>
+            </div>
+            <div class="card-actions">
+              <a
+                class="btn btn-secondary"
+                href="https://bens2i.github.io/Resource_Allocation_us/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Abrir projeto</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <span class="card-badge badge-sand">Orçamento</span>
+              <h3 class="card-title">Budget &amp; Inflation</h3>
+              <p class="card-text">Planejamento orçamentário e simulação do impacto da inflação ao longo do tempo.</p>
+            </div>
+            <div class="card-actions">
+              <a
+                class="btn btn-secondary"
+                href="https://bens2i.github.io/budget_infl/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Abrir projeto</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="section section-subtle">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <header class="section-header">
+              <h2 class="section-title">Tem algum processo que poderia ser mais simples?</h2>
+              <p class="section-subtitle">Envie uma mensagem para conversarmos sobre o seu cenário.</p>
+            </header>
+
+            <div class="coverage-box">
+              <svg class="coverage-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <p class="coverage-text">Atendimento remoto para empresas de todo o Brasil e presencial em Indaiatuba-SP e região de Campinas.</p>
+            </div>
+
+            <div class="direct-email-card">
+              <span class="direct-email-label">Contato direto por e-mail</span>
+              <div class="direct-email-row">
+                <a class="direct-email-address" href="mailto:benjibenisi2@gmail.com">benjibenisi2@gmail.com</a>
+                <button class="btn btn-secondary" type="button" data-copy-email>Copiar e-mail</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <form
+              id="contact-form"
+              class="contact-form"
+              action="https://formsubmit.co/benjibenisi2@gmail.com"
+              method="POST"
+            >
+              <div class="form-field">
+                <label class="form-label" for="name">Nome</label>
+                <input
+                  id="name"
+                  class="form-input"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  placeholder="Seu nome"
+                  required
+                >
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="email">E-mail</label>
+                <input
+                  id="email"
+                  class="form-input"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="voce@empresa.com.br"
+                  required
+                >
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="interest">Assunto / Ferramenta</label>
+                <select id="interest" class="form-select" name="interest">
+                  <option value="Projetos pontuais">Projetos pontuais</option>
+                  <option value="Revisão de processos">Revisão de processos</option>
+                  <option value="Leitor de XML de NF-e">Leitor de XML de NF-e</option>
+                  <option value="Precificação e Margem">Precificação e Margem</option>
+                  <option value="Descasamento de Caixa">Descasamento de Caixa</option>
+                  <option value="Controle de Estoque">Controle de Estoque</option>
+                  <option value="Outro cenário">Outro cenário</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="message">Mensagem</label>
+                <textarea
+                  id="message"
+                  class="form-textarea"
+                  name="message"
+                  placeholder="Conte brevemente sobre o processo ou ferramenta que gostaria de estruturar."
+                  required
+                ></textarea>
+              </div>
+
+              <button id="submit-btn" class="btn btn-primary form-submit" type="submit">Enviar mensagem</button>
+
+              <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+
+              <div id="contact-fallback" class="form-fallback" hidden>
+                <div class="form-fallback-actions">
+                  <a id="fallback-mailto" class="btn btn-secondary" href="mailto:benjibenisi2@gmail.com">Abrir no seu aplicativo de e-mail</a>
+                  <button id="fallback-copy-email" class="btn btn-ghost" type="button" data-copy-email>Copiar e-mail</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <strong>bens2i</strong>
+          <span class="footer-domain">www.bens2i.com</span>
+          <span>Brasil (remoto) • Indaiatuba-SP e região de Campinas</span>
+        </div>
+        <a class="footer-top-link" href="#topo">Voltar ao topo</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/app.js" defer></script>
 </body>
 </html>

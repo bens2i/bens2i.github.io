@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Prévia visual do Funil de Vendas Kanban">
+  <rect width="640" height="360" fill="#E6F0EC"/>
+  <!-- Janela -->
+  <rect x="28" y="24" width="584" height="312" rx="14" fill="#FFFFFF" stroke="#C9DCD4" stroke-width="1.5"/>
+  <!-- Barra superior -->
+  <rect x="28" y="24" width="584" height="36" rx="14" fill="#F6FAF8"/>
+  <rect x="28" y="46" width="584" height="14" fill="#F6FAF8"/>
+  <line x1="28" y1="60" x2="612" y2="60" stroke="#E2ECE7" stroke-width="1"/>
+  <circle cx="48" cy="42" r="4.5" fill="#D5E3DD"/>
+  <circle cx="64" cy="42" r="4.5" fill="#D5E3DD"/>
+  <circle cx="80" cy="42" r="4.5" fill="#D5E3DD"/>
+  <rect x="196" y="33" width="248" height="18" rx="9" fill="#E6F0EC"/>
+  <text x="320" y="45" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10" fill="#1E3B2F">Funil_Vendas_Demo • CRM Kanban</text>
+
+  <!-- KPIs superiores -->
+  <rect x="48" y="74" width="172" height="48" rx="10" fill="#FAF9F6" stroke="#E5E2DA" stroke-width="1"/>
+  <text x="62" y="92" font-family="system-ui, sans-serif" font-size="9.5" fill="#525860">Em negociação</text>
+  <text x="62" y="112" font-family="system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#181A1B">R$ 94.500</text>
+
+  <rect x="234" y="74" width="172" height="48" rx="10" fill="#E6F0EC"/>
+  <text x="248" y="92" font-family="system-ui, sans-serif" font-size="9.5" fill="#1E3B2F">Fechado no mês</text>
+  <text x="248" y="112" font-family="system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#1E3B2F">R$ 38.200</text>
+
+  <rect x="420" y="74" width="172" height="48" rx="10" fill="#FBECEB"/>
+  <text x="434" y="92" font-family="system-ui, sans-serif" font-size="9.5" fill="#7A231E">Leads atrasados</text>
+  <text x="434" y="112" font-family="system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#7A231E">2 hoje</text>
+
+  <!-- 4 Colunas Kanban -->
+  <!-- Coluna 1: Novo Lead -->
+  <rect x="48" y="136" width="128" height="184" rx="10" fill="#FAF9F6" stroke="#E5E2DA" stroke-width="1"/>
+  <text x="60" y="156" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#181A1B">Novo Lead</text>
+  <rect x="148" y="144" width="18" height="16" rx="8" fill="#E6EFF6"/>
+  <text x="157" y="155" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="600" fill="#1F3647">2</text>
+
+  <rect x="56" y="168" width="112" height="62" rx="8" fill="#FFFFFF" stroke="#E5E2DA" stroke-width="1"/>
+  <circle cx="68" cy="182" r="3.5" fill="#2E5A4C"/>
+  <text x="77" y="185" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" fill="#181A1B">Metalúrgica Sul</text>
+  <text x="64" y="203" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#2E5A4C">R$ 18.000</text>
+  <text x="64" y="219" font-family="system-ui, sans-serif" font-size="8.5" fill="#525860">Retorno: amanhã</text>
+
+  <rect x="56" y="238" width="112" height="62" rx="8" fill="#FFFFFF" stroke="#E5E2DA" stroke-width="1"/>
+  <circle cx="68" cy="252" r="3.5" fill="#C9936B"/>
+  <text x="77" y="255" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" fill="#181A1B">Agro Indaiá</text>
+  <text x="64" y="273" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#181A1B">R$ 12.500</text>
+  <text x="64" y="289" font-family="system-ui, sans-serif" font-size="8.5" fill="#525860">2 dias parado</text>
+
+  <!-- Coluna 2: Em Conversa -->
+  <rect x="188" y="136" width="128" height="184" rx="10" fill="#FAF9F6" stroke="#E5E2DA" stroke-width="1"/>
+  <text x="200" y="156" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#181A1B">Em Conversa</text>
+  <rect x="288" y="144" width="18" height="16" rx="8" fill="#ECEAF7"/>
+  <text x="297" y="155" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="600" fill="#2C2747">2</text>
+
+  <rect x="196" y="168" width="112" height="62" rx="8" fill="#FFFFFF" stroke="#E5E2DA" stroke-width="1"/>
+  <circle cx="208" cy="182" r="3.5" fill="#C96B63"/>
+  <text x="217" y="185" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" fill="#181A1B">Distrib. Atlas</text>
+  <text x="204" y="203" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#181A1B">R$ 26.000</text>
+  <text x="204" y="219" font-family="system-ui, sans-serif" font-size="8.5" fill="#7A231E">Atrasado hoje</text>
+
+  <rect x="196" y="238" width="112" height="62" rx="8" fill="#FFFFFF" stroke="#E5E2DA" stroke-width="1"/>
+  <circle cx="208" cy="252" r="3.5" fill="#2E5A4C"/>
+  <text x="217" y="255" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" fill="#181A1B">Clínica Vida</text>
+  <text x="204" y="273" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#181A1B">R$ 9.400</text>
+  <text x="204" y="289" font-family="system-ui, sans-serif" font-size="8.5" fill="#525860">Em dia</text>
+
+  <!-- Coluna 3: Proposta -->
+  <rect x="328" y="136" width="128" height="184" rx="10" fill="#FAF9F6" stroke="#E5E2DA" stroke-width="1"/>
+  <text x="340" y="156" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#181A1B">Proposta</text>
+  <rect x="428" y="144" width="18" height="16" rx="8" fill="#F6EDE5"/>
+  <text x="437" y="155" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="600" fill="#473023">2</text>
+
+  <rect x="336" y="168" width="112" height="62" rx="8" fill="#FFFFFF" stroke="#E5E2DA" stroke-width="1"/>
+  <circle cx="348" cy="182" r="3.5" fill="#2E5A4C"/>
+  <text x="357" y="185" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" fill="#181A1B">Logística RMC</text>
+  <text x="344" y="203" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#2E5A4C">R$ 28.600</text>
+  <text x="344" y="219" font-family="system-ui, sans-serif" font-size="8.5" fill="#525860">Envio validado</text>
+
+  <rect x="336" y="238" width="112" height="62" rx="8" fill="#FFFFFF" stroke="#E5E2DA" stroke-width="1"/>
+  <circle cx="348" cy="252" r="3.5" fill="#C96B63"/>
+  <text x="357" y="255" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" fill="#181A1B">Plásticos CP</text>
+  <text x="344" y="273" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#181A1B">R$ 14.200</text>
+  <text x="344" y="289" font-family="system-ui, sans-serif" font-size="8.5" fill="#7A231E">Cobrar retorno</text>
+
+  <!-- Coluna 4: Fechado -->
+  <rect x="468" y="136" width="124" height="184" rx="10" fill="#E6F0EC" stroke="#C9DCD4" stroke-width="1"/>
+  <text x="480" y="156" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#1E3B2F">Fechado</text>
+  <rect x="564" y="144" width="18" height="16" rx="8" fill="#2E5A4C"/>
+  <text x="573" y="155" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="600" fill="#FFFFFF">2</text>
+
+  <rect x="476" y="168" width="108" height="62" rx="8" fill="#FFFFFF" stroke="#C9DCD4" stroke-width="1"/>
+  <text x="484" y="185" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" fill="#181A1B">Grupo Vértice</text>
+  <text x="484" y="203" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#2E5A4C">R$ 22.000</text>
+  <text x="484" y="219" font-family="system-ui, sans-serif" font-size="8.5" fill="#1E3B2F">Ganho • Mar</text>
+
+  <rect x="476" y="238" width="108" height="62" rx="8" fill="#FFFFFF" stroke="#C9DCD4" stroke-width="1"/>
+  <text x="484" y="255" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" fill="#181A1B">Ind. Horizonte</text>
+  <text x="484" y="273" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#2E5A4C">R$ 16.200</text>
+  <text x="484" y="289" font-family="system-ui, sans-serif" font-size="8.5" fill="#1E3B2F">Ganho • Mar</text>
+</svg>

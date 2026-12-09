@@ -25,6 +25,7 @@ REQUIRED_FILES = [
     "assets/img/previews/precificacao.svg",
     "assets/img/previews/fluxo-caixa.svg",
     "assets/img/previews/estoque.svg",
+    "assets/img/previews/funil-vendas.svg",
     "assets/img/previews/rain-forecast.svg",
     "assets/img/previews/allocation-br.svg",
     "assets/img/previews/allocation-us.svg",
@@ -36,6 +37,7 @@ OFFICIAL_URLS = [
     "https://bens2i.github.io/Calc_Precifica_Produto/",
     "https://bens2i.github.io/sim_fluxo_caixa/",
     "https://bens2i.github.io/sim_Cntrl_estoq/",
+    "https://www.bens2i.com/Funil_Vendas_Demo/",
     "https://bens2i.github.io/rain_forecast/",
     "https://bens2i.github.io/Resource_Allocation/",
     "https://bens2i.github.io/Resource_Allocation_us/",
@@ -56,6 +58,7 @@ OFFICIAL_TEXTS = [
     "Ajustes e aprovação final (2 a 3 dias úteis)",
     "Pós-entrega flexível",
     "Demonstrações",
+    "Funil de Vendas",
     "Laboratório",
     "Otimização de Portfólio",
     "Simulador FIRE",
@@ -64,7 +67,7 @@ OFFICIAL_TEXTS = [
     "Engenheiro formado pela Poli-USP",
     "Tem algum processo que poderia ser mais simples?",
     "Envie uma mensagem para agendarmos a conversa inicial de 30 minutos.",
-    "Atendimento remoto para empresas de todo o Brasil e presencial em Indaiatuba-SP e região de Campinas.",
+    "Atendimento remoto / presencial em Indaiatuba-SP e região de Campinas.",
 ]
 
 REQUIRED_THEME_TOKENS = [
@@ -192,6 +195,7 @@ def check_cname_robots_sitemap(errors: list[str]) -> None:
         "assets/img/previews/precificacao.svg",
         "assets/img/previews/fluxo-caixa.svg",
         "assets/img/previews/estoque.svg",
+        "assets/img/previews/funil-vendas.svg",
         "assets/img/previews/rain-forecast.svg",
         "assets/img/previews/allocation-br.svg",
         "assets/img/previews/allocation-us.svg",

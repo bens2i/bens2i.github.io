@@ -309,14 +309,14 @@
         showFormStatus(
           statusBox,
           "success",
-          "Mensagem enviada com sucesso! Retornaremos o contato em breve pelo e-mail ou celular informado."
+          "Mensagem enviada com sucesso! Retornarei o contato em breve pelo e-mail ou celular informado."
         );
         form.reset();
       } catch (error) {
         showFormStatus(
           statusBox,
           "error",
-          "Não foi possível concluir o envio automático agora. Você pode enviar sua mensagem diretamente pelo seu aplicativo de e-mail ou copiar nosso endereço abaixo."
+          "Não foi possível concluir o envio automático agora. Você pode enviar sua mensagem diretamente pelo seu aplicativo de e-mail ou copiar meu endereço abaixo."
         );
 
         if (fallbackMailto) {

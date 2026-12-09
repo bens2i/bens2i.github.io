@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Prévia visual do Radar de Retenção e Ciclo de Recompra">
+  <rect width="640" height="360" fill="#ECEAF7"/>
+  <!-- Janela -->
+  <rect x="28" y="24" width="584" height="312" rx="14" fill="#FFFFFF" stroke="#D5D1EC" stroke-width="1.5"/>
+  <!-- Barra superior -->
+  <rect x="28" y="24" width="584" height="36" rx="14" fill="#F8F7FC"/>
+  <rect x="28" y="46" width="584" height="14" fill="#F8F7FC"/>
+  <line x1="28" y1="60" x2="612" y2="60" stroke="#E5E2F2" stroke-width="1"/>
+  <circle cx="48" cy="42" r="4.5" fill="#D5D1EC"/>
+  <circle cx="64" cy="42" r="4.5" fill="#D5D1EC"/>
+  <circle cx="80" cy="42" r="4.5" fill="#D5D1EC"/>
+  <rect x="190" y="33" width="260" height="18" rx="9" fill="#ECEAF7"/>
+  <text x="320" y="45" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10" fill="#2C2747">monitor_cliente_demo • Radar RFM</text>
+
+  <!-- KPIs superiores -->
+  <rect x="48" y="74" width="172" height="50" rx="10" fill="#FBECEB"/>
+  <text x="62" y="92" font-family="system-ui, sans-serif" font-size="9.5" fill="#7A231E">Receita em Risco</text>
+  <text x="62" y="113" font-family="system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#7A231E">R$ 62.400</text>
+
+  <rect x="234" y="74" width="172" height="50" rx="10" fill="#F6EDE5"/>
+  <text x="248" y="92" font-family="system-ui, sans-serif" font-size="9.5" fill="#473023">Alerta Crítico</text>
+  <text x="248" y="113" font-family="system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#473023">9 clientes</text>
+
+  <rect x="420" y="74" width="172" height="50" rx="10" fill="#E6F0EC"/>
+  <text x="434" y="92" font-family="system-ui, sans-serif" font-size="9.5" fill="#1E3B2F">Taxa de Recompra</text>
+  <text x="434" y="113" font-family="system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#1E3B2F">68,4%</text>
+
+  <!-- Bloco esquerdo: Segmentos RFM -->
+  <rect x="48" y="138" width="246" height="182" rx="12" fill="#FAF9F6" stroke="#E5E2DA" stroke-width="1"/>
+  <text x="64" y="160" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#181A1B">Distribuição da Carteira (RFM)</text>
+
+  <text x="64" y="185" font-family="system-ui, sans-serif" font-size="9.5" fill="#525860">Campeões</text>
+  <rect x="134" y="177" width="144" height="9" rx="4.5" fill="#E5E2DA"/>
+  <rect x="134" y="177" width="112" height="9" rx="4.5" fill="#2E5A4C"/>
+
+  <text x="64" y="213" font-family="system-ui, sans-serif" font-size="9.5" fill="#525860">Fiéis</text>
+  <rect x="134" y="205" width="144" height="9" rx="4.5" fill="#E5E2DA"/>
+  <rect x="134" y="205" width="96" height="9" rx="4.5" fill="#5E98C2"/>
+
+  <text x="64" y="241" font-family="system-ui, sans-serif" font-size="9.5" fill="#525860">Em Atenção</text>
+  <rect x="134" y="233" width="144" height="9" rx="4.5" fill="#E5E2DA"/>
+  <rect x="134" y="233" width="70" height="9" rx="4.5" fill="#C9936B"/>
+
+  <text x="64" y="269" font-family="system-ui, sans-serif" font-size="9.5" fill="#525860">Em Risco</text>
+  <rect x="134" y="261" width="144" height="9" rx="4.5" fill="#E5E2DA"/>
+  <rect x="134" y="261" width="52" height="9" rx="4.5" fill="#C96B63"/>
+
+  <text x="64" y="297" font-family="system-ui, sans-serif" font-size="9.5" fill="#525860">Hibernando</text>
+  <rect x="134" y="289" width="144" height="9" rx="4.5" fill="#E5E2DA"/>
+  <rect x="134" y="289" width="34" height="9" rx="4.5" fill="#8C82BF"/>
+
+  <!-- Bloco direito: Fila priorizada -->
+  <rect x="308" y="138" width="284" height="182" rx="12" fill="#FFFFFF" stroke="#E5E2DA" stroke-width="1"/>
+  <text x="324" y="160" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#181A1B">Fila Priorizada de Recompra</text>
+
+  <line x1="308" y1="210" x2="592" y2="210" stroke="#EFECE6" stroke-width="1"/>
+  <line x1="308" y1="262" x2="592" y2="262" stroke="#EFECE6" stroke-width="1"/>
+
+  <!-- Linha 1 -->
+  <text x="324" y="185" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#181A1B">Comercial Norte Ltda</text>
+  <text x="324" y="200" font-family="ui-monospace, monospace" font-size="9" fill="#525860">Ciclo: 30d • Sem pedido há 48d</text>
+  <rect x="514" y="177" width="64" height="20" rx="10" fill="#FBECEB"/>
+  <text x="546" y="190" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="600" fill="#7A231E">Em Risco</text>
+
+  <!-- Linha 2 -->
+  <text x="324" y="233" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#181A1B">Distribuidora Vale</text>
+  <text x="324" y="248" font-family="ui-monospace, monospace" font-size="9" fill="#525860">Ciclo: 45d • Sem pedido há 52d</text>
+  <rect x="514" y="225" width="64" height="20" rx="10" fill="#F6EDE5"/>
+  <text x="546" y="238" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="600" fill="#473023">Atenção</text>
+
+  <!-- Linha 3 -->
+  <text x="324" y="285" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#181A1B">Rede Central Paulista</text>
+  <text x="324" y="300" font-family="ui-monospace, monospace" font-size="9" fill="#525860">Ciclo: 21d • Próxima recompra: 3d</text>
+  <rect x="514" y="277" width="64" height="20" rx="10" fill="#E6F0EC"/>
+  <text x="546" y="290" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="600" fill="#1E3B2F">No Prazo</text>
+</svg>

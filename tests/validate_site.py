@@ -26,6 +26,7 @@ REQUIRED_FILES = [
     "assets/img/previews/fluxo-caixa.svg",
     "assets/img/previews/estoque.svg",
     "assets/img/previews/funil-vendas.svg",
+    "assets/img/previews/monitor-cliente.svg",
     "assets/img/previews/rain-forecast.svg",
     "assets/img/previews/allocation-br.svg",
     "assets/img/previews/allocation-us.svg",
@@ -38,6 +39,7 @@ OFFICIAL_URLS = [
     "https://bens2i.github.io/sim_fluxo_caixa/",
     "https://bens2i.github.io/sim_Cntrl_estoq/",
     "https://www.bens2i.com/Funil_Vendas_Demo/",
+    "https://www.bens2i.com/monitor_cliente_demo/",
     "https://bens2i.github.io/rain_forecast/",
     "https://bens2i.github.io/Resource_Allocation/",
     "https://bens2i.github.io/Resource_Allocation_us/",
@@ -45,10 +47,10 @@ OFFICIAL_URLS = [
 ]
 
 OFFICIAL_TEXTS = [
-    "Ferramentas sob medida para a rotina da sua empresa.",
-    "Desenvolvo soluções simples e práticas para resolver gargalos operacionais, organizar dados e substituir processos manuais.",
+    "Ferramentas sob medida. Sem a rigidez de sistemas prontos.",
+    "Desenvolvo ferramentas flexíveis para a rotina da sua empresa — adaptadas aos seus processos, e não o contrário.",
     "Agendar conversa inicial",
-    "Como atuo",
+    "Formatos de trabalho",
     "Projetos pontuais",
     "Revisão completa de processos",
     "Como funciona na prática",
@@ -59,6 +61,7 @@ OFFICIAL_TEXTS = [
     "Pós-entrega flexível",
     "Demonstrações",
     "Funil de Vendas",
+    "Radar de Retenção",
     "Laboratório",
     "Otimização de Portfólio",
     "Simulador FIRE",
@@ -67,7 +70,7 @@ OFFICIAL_TEXTS = [
     "Engenheiro formado pela Poli-USP",
     "Tem algum processo que poderia ser mais simples?",
     "Envie uma mensagem para agendarmos a conversa inicial de 30 minutos.",
-    "Atendimento remoto / presencial em Indaiatuba-SP e região de Campinas.",
+    "Atendimento remoto | presencial em Indaiatuba-SP e região.",
 ]
 
 REQUIRED_THEME_TOKENS = [
@@ -196,6 +199,7 @@ def check_cname_robots_sitemap(errors: list[str]) -> None:
         "assets/img/previews/fluxo-caixa.svg",
         "assets/img/previews/estoque.svg",
         "assets/img/previews/funil-vendas.svg",
+        "assets/img/previews/monitor-cliente.svg",
         "assets/img/previews/rain-forecast.svg",
         "assets/img/previews/allocation-br.svg",
         "assets/img/previews/allocation-us.svg",

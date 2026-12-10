@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laboratório | bens2i</title>
+  <meta name="description" content="Estudos independentes e ferramentas voltadas para alocação de portfólio, finanças pessoais e modelagem de dados desenvolvidas por bens2i.">
+  <link rel="canonical" href="https://www.bens2i.com/laboratorio.html">
+  <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://www.bens2i.com/laboratorio.html">
+  <meta property="og:title" content="Laboratório | bens2i">
+  <meta property="og:description" content="Estudos independentes e ferramentas voltadas para alocação de portfólio, finanças pessoais e modelagem de dados.">
+  <meta property="og:image" content="./assets/img/og-cover.svg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Laboratório | bens2i">
+  <meta name="twitter:description" content="Estudos independentes e ferramentas voltadas para alocação de portfólio, finanças pessoais e modelagem de dados.">
+  <meta name="twitter:image" content="./assets/img/og-cover.svg">
+
+  <!-- Inicializacao imediata de tema (evita flash branco) -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("portfolio_theme");
+        var resolvedTheme = savedTheme === "dark" || savedTheme === "light"
+          ? savedTheme
+          : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", resolvedTheme);
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+
+  <!-- Tipografia -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Folhas de estilo (caminhos estritamente relativos) -->
+  <link rel="stylesheet" href="./assets/css/tokens.css">
+  <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <div class="header-top">
+          <a class="brand-link" href="./index.html" aria-label="bens2i — Voltar para a página inicial">
+            <span class="brand-mark" aria-hidden="true">b2</span>
+            <span>bens2i</span>
+          </a>
+
+          <button
+            id="theme-toggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="Alternar tema claro e escuro"
+            title="Alternar tema"
+          >
+            <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5"/>
+              <line x1="12" y1="1" x2="12" y2="3"/>
+              <line x1="12" y1="21" x2="12" y2="23"/>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+              <line x1="1" y1="12" x2="3" y2="12"/>
+              <line x1="21" y1="12" x2="23" y2="12"/>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="nav-scroll">
+          <nav class="site-nav" aria-label="Navegação do laboratório">
+            <a class="nav-link" href="./index.html">← Voltar para a página inicial</a>
+            <a class="nav-link" href="./index.html#contato">Contato</a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="page-hero">
+      <div class="container">
+        <a class="back-link" href="./index.html">
+          <span aria-hidden="true">←</span>
+          <span>Voltar para a página inicial</span>
+        </a>
+        <div class="hero-content">
+          <h1 class="hero-title">Laboratório</h1>
+          <p class="hero-subtitle">Estudos independentes e ferramentas voltadas para alocação de portfólio, finanças pessoais e modelagem de dados.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-subtle">
+      <div class="container">
+        <div class="cards-grid">
+          <article class="card card--lab">
+            <a
+              class="lab-media"
+              href="https://bens2i.github.io/Resource_Allocation_us/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Abrir ferramenta: Otimização de Portfólio"
+            >
+              <img
+                src="./assets/img/previews/allocation-us.svg"
+                alt="Prévia da ferramenta Otimização de Portfólio"
+                width="640"
+                height="360"
+                loading="lazy"
+              >
+            </a>
+            <div class="lab-content">
+              <div class="card-body">
+                <h2 class="lab-title">Otimização de Portfólio</h2>
+                <p class="lab-text">Simulação de alocação de ativos com foco em risco e retorno.</p>
+              </div>
+              <a
+                class="lab-link"
+                href="https://bens2i.github.io/Resource_Allocation_us/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Abrir ferramenta</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card card--lab">
+            <a
+              class="lab-media"
+              href="https://bens2i.github.io/Resource_Allocation/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Abrir ferramenta: Simulador FIRE"
+            >
+              <img
+                src="./assets/img/previews/allocation-br.svg"
+                alt="Prévia da ferramenta Simulador FIRE"
+                width="640"
+                height="360"
+                loading="lazy"
+              >
+            </a>
+            <div class="lab-content">
+              <div class="card-body">
+                <h2 class="lab-title">Simulador FIRE</h2>
+                <p class="lab-text">Projeção de independência financeira e ciclo de acumulação.</p>
+              </div>
+              <a
+                class="lab-link"
+                href="https://bens2i.github.io/Resource_Allocation/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Abrir ferramenta</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card card--lab">
+            <a
+              class="lab-media"
+              href="https://bens2i.github.io/budget_infl/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Abrir ferramenta: Inflação Pessoal"
+            >
+              <img
+                src="./assets/img/previews/budget-inflation.svg"
+                alt="Prévia da ferramenta Inflação Pessoal"
+                width="640"
+                height="360"
+                loading="lazy"
+              >
+            </a>
+            <div class="lab-content">
+              <div class="card-body">
+                <h2 class="lab-title">Inflação Pessoal</h2>
+                <p class="lab-text">Comparativo da evolução do orçamento familiar frente aos índices tradicionais.</p>
+              </div>
+              <a
+                class="lab-link"
+                href="https://bens2i.github.io/budget_infl/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Abrir ferramenta</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card card--lab">
+            <a
+              class="lab-media"
+              href="https://bens2i.github.io/rain_forecast/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Abrir ferramenta: Previsão de Chuva"
+            >
+              <img
+                src="./assets/img/previews/rain-forecast.svg"
+                alt="Prévia da ferramenta Previsão de Chuva"
+                width="640"
+                height="360"
+                loading="lazy"
+              >
+            </a>
+            <div class="lab-content">
+              <div class="card-body">
+                <h2 class="lab-title">Previsão de Chuva</h2>
+                <p class="lab-text">Visualização interativa de modelos meteorológicos e histórico de precipitação.</p>
+              </div>
+              <a
+                class="lab-link"
+                href="https://bens2i.github.io/rain_forecast/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Abrir ferramenta</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <strong>bens2i</strong>
+          <span class="footer-domain">www.bens2i.com</span>
+          <span>Atendimento remoto | presencial em Indaiatuba-SP e região</span>
+        </div>
+        <a class="footer-top-link" href="./index.html">Voltar para a página inicial</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/app.js" defer></script>
+  <script data-goatcounter="https://bens2i.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

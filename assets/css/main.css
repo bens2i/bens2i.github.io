@@ -607,9 +607,64 @@ ol {
   color: var(--text-secondary);
 }
 
-/* Secao discreta: Laboratorio / Outros projetos */
+/* Bloco de nota discreto: Sobre o uso de IA */
+.ai-callout {
+  margin-top: 28px;
+  padding: 22px 24px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent-primary);
+  background-color: var(--bg-subtle);
+}
+
+.ai-callout-title {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+}
+
+.ai-callout-text {
+  margin-top: 8px;
+  max-width: 78ch;
+  font-size: 0.94rem;
+  line-height: 1.68;
+  color: var(--text-secondary);
+}
+
+/* Secao enxuta: Laboratorio na home + pagina dedicada */
 .section-lab {
   padding: 48px 0;
+}
+
+.lab-teaser {
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.page-hero {
+  padding: 40px 0 32px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  min-width: 44px;
+  margin-bottom: 12px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: color var(--transition-fast);
+}
+
+.back-link:hover {
+  color: var(--accent-primary);
 }
 
 .card--lab {
@@ -1011,6 +1066,14 @@ ol {
   .section-lab,
   .section-about {
     padding: 60px 0;
+  }
+
+  .page-hero {
+    padding: 56px 0 40px;
+  }
+
+  .ai-callout {
+    padding: 24px 28px;
   }
 
   .timeline-item {

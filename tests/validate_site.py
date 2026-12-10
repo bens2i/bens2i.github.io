@@ -16,6 +16,7 @@ REQUIRED_FILES = [
     "robots.txt",
     "sitemap.xml",
     "index.html",
+    "laboratorio.html",
     "assets/css/tokens.css",
     "assets/css/main.css",
     "assets/js/app.js",
@@ -33,22 +34,25 @@ REQUIRED_FILES = [
     "assets/img/previews/budget-inflation.svg",
 ]
 
-OFFICIAL_URLS = [
+DEMO_URLS = [
     "https://bens2i.github.io/leitor_xml_demo/",
     "https://bens2i.github.io/Calc_Precifica_Produto/",
     "https://bens2i.github.io/sim_fluxo_caixa/",
     "https://bens2i.github.io/sim_Cntrl_estoq/",
     "https://www.bens2i.com/Funil_Vendas_Demo/",
     "https://www.bens2i.com/monitor_cliente_demo/",
-    "https://bens2i.github.io/rain_forecast/",
-    "https://bens2i.github.io/Resource_Allocation/",
+]
+
+LAB_URLS = [
     "https://bens2i.github.io/Resource_Allocation_us/",
+    "https://bens2i.github.io/Resource_Allocation/",
     "https://bens2i.github.io/budget_infl/",
+    "https://bens2i.github.io/rain_forecast/",
 ]
 
 OFFICIAL_TEXTS = [
-    "Ferramentas sob medida. Sem a rigidez de sistemas prontos.",
-    "Desenvolvo ferramentas flexíveis para a rotina da sua empresa — adaptadas aos seus processos, e não o contrário.",
+    "Ferramentas sob medida para a rotina da sua empresa.",
+    "Diferente de sistemas engessados, desenvolvo ferramentas com flexibilidade total — desenhadas exatamente para as regras, os dados e o jeito que o seu negócio funciona.",
     "Agendar conversa inicial",
     "Formatos de trabalho",
     "Projetos pontuais",
@@ -62,15 +66,24 @@ OFFICIAL_TEXTS = [
     "Demonstrações",
     "Funil de Vendas",
     "Radar de Retenção",
+    "Sobre o uso de Inteligência Artificial",
+    "As demonstrações acima não utilizam agentes de IA — e isso é intencional.",
     "Laboratório",
-    "Otimização de Portfólio",
-    "Simulador FIRE",
-    "Inflação Pessoal",
-    "Previsão de Chuva",
+    "Acessar o laboratório ↗",
     "Engenheiro formado pela Poli-USP",
     "Tem algum processo que poderia ser mais simples?",
     "Envie uma mensagem para agendarmos a conversa inicial de 30 minutos.",
     "Atendimento remoto | presencial em Indaiatuba-SP e região.",
+]
+
+LAB_TEXTS = [
+    "Voltar para a página inicial",
+    "Laboratório",
+    "Estudos independentes e ferramentas voltadas para alocação de portfólio, finanças pessoais e modelagem de dados.",
+    "Otimização de Portfólio",
+    "Simulador FIRE",
+    "Inflação Pessoal",
+    "Previsão de Chuva",
 ]
 
 REQUIRED_THEME_TOKENS = [
@@ -270,15 +283,52 @@ def check_index_html(errors: list[str]) -> None:
     if abs_paths:
         errors.append(f"Caminhos internos absolutos proibidos encontrados em index.html: {abs_paths}")
 
-    # Presenca das 8 URLs oficiais
-    for url in OFFICIAL_URLS:
+    # Presenca das URLs de demonstracoes e link para o laboratorio
+    for url in DEMO_URLS:
         if url not in html:
-            errors.append(f"URL oficial ausente em index.html: {url}")
+            errors.append(f"URL oficial de demonstracao ausente em index.html: {url}")
+
+    if 'href="./laboratorio.html"' not in html:
+        errors.append('Link para ./laboratorio.html ausente em index.html')
 
     # Presenca dos textos oficiais
     for text in OFFICIAL_TEXTS:
         if text not in html:
             errors.append(f"Texto oficial ausente em index.html: {text}")
+
+
+def check_laboratorio_html(errors: list[str]) -> None:
+    lab_path = ROOT / "laboratorio.html"
+    if not lab_path.is_file():
+        return
+
+    html = read_utf8_no_bom(lab_path, errors)
+
+    required_snippets = [
+        '<html lang="pt-BR">',
+        '<meta name="viewport" content="width=device-width, initial-scale=1.0">',
+        '<link rel="canonical" href="https://www.bens2i.com/laboratorio.html">',
+        'href="./index.html"',
+        'https://bens2i.goatcounter.com/count',
+    ]
+    for snippet in required_snippets:
+        if snippet not in html:
+            errors.append(f"laboratorio.html ausente de trecho obrigatorio: {snippet}")
+
+    if "benjibenisi2@gmail.com" in html:
+        errors.append("E-mail pessoal nao deve ficar exposto em laboratorio.html")
+
+    abs_paths = re.findall(r'''(?:href|src)\s*=\s*["'](/[^"']*)["']''', html, flags=re.IGNORECASE)
+    if abs_paths:
+        errors.append(f"Caminhos internos absolutos proibidos encontrados em laboratorio.html: {abs_paths}")
+
+    for url in LAB_URLS:
+        if url not in html:
+            errors.append(f"URL oficial de laboratorio ausente em laboratorio.html: {url}")
+
+    for text in LAB_TEXTS:
+        if text not in html:
+            errors.append(f"Texto oficial ausente em laboratorio.html: {text}")
 
 
 def check_css(errors: list[str]) -> None:
@@ -357,6 +407,7 @@ def main() -> int:
     check_required_files(errors)
     check_cname_robots_sitemap(errors)
     check_index_html(errors)
+    check_laboratorio_html(errors)
     check_css(errors)
     check_js(errors)
     check_privacy_and_placeholders(errors)

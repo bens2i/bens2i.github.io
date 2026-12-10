@@ -69,7 +69,7 @@ OFFICIAL_TEXTS = [
     "Sobre o uso de Inteligência Artificial",
     "As demonstrações acima não utilizam agentes de IA — e isso é intencional.",
     "Laboratório",
-    "Acessar o laboratório ↗",
+    "Acessar o laboratório →",
     "Engenheiro formado pela Poli-USP",
     "Tem algum processo que poderia ser mais simples?",
     "Envie uma mensagem para agendarmos a conversa inicial de 30 minutos.",

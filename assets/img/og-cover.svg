@@ -36,6 +36,6 @@
 
   <!-- Footer line -->
   <rect x="88" y="514" width="676" height="1.5" fill="#E5E2DA"/>
-  <text x="88" y="554" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="18" font-weight="500" fill="#2E5A4C">www.bens2i.com</text>
-  <text x="292" y="554" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="18" font-weight="400" fill="#525860">Brasil (remoto) • Indaiatuba-SP e região de Campinas</text>
+  <text x="88" y="554" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="18" font-weight="500" fill="#2E5A4C">bens2i.com</text>
+  <text x="236" y="554" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="18" font-weight="400" fill="#525860">Atendimento remoto | presencial em Indaiatuba-SP e região</text>
 </svg>

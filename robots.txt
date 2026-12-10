@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.bens2i.com/sitemap.xml
+Sitemap: https://bens2i.com/sitemap.xml

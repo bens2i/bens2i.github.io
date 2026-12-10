@@ -1,4 +1,4 @@
-"""Auditoria automatizada do site estatico bens2i (www.bens2i.com)."""
+"""Auditoria automatizada do site estatico bens2i (https://bens2i.com)."""
 
 from __future__ import annotations
 
@@ -35,19 +35,19 @@ REQUIRED_FILES = [
 ]
 
 DEMO_URLS = [
-    "https://bens2i.github.io/leitor_xml_demo/",
-    "https://bens2i.github.io/Calc_Precifica_Produto/",
-    "https://bens2i.github.io/sim_fluxo_caixa/",
-    "https://bens2i.github.io/sim_Cntrl_estoq/",
-    "https://www.bens2i.com/Funil_Vendas_Demo/",
-    "https://www.bens2i.com/monitor_cliente_demo/",
+    "https://bens2i.com/leitor_xml_demo/",
+    "https://bens2i.com/Calc_Precifica_Produto/",
+    "https://bens2i.com/sim_fluxo_caixa/",
+    "https://bens2i.com/sim_Cntrl_estoq/",
+    "https://bens2i.com/Funil_Vendas_Demo/",
+    "https://bens2i.com/monitor_cliente_demo/",
 ]
 
 LAB_URLS = [
-    "https://bens2i.github.io/Resource_Allocation_us/",
-    "https://bens2i.github.io/Resource_Allocation/",
-    "https://bens2i.github.io/budget_infl/",
-    "https://bens2i.github.io/rain_forecast/",
+    "https://bens2i.com/Resource_Allocation_us/",
+    "https://bens2i.com/Resource_Allocation/",
+    "https://bens2i.com/budget_infl/",
+    "https://bens2i.com/rain_forecast/",
 ]
 
 OFFICIAL_TEXTS = [
@@ -176,14 +176,14 @@ def check_cname_robots_sitemap(errors: list[str]) -> None:
     cname_path = ROOT / "CNAME"
     if cname_path.is_file():
         cname_content = read_utf8_no_bom(cname_path, errors).strip()
-        if cname_content != "www.bens2i.com":
-            errors.append(f"Conteudo de CNAME invalido: '{cname_content}' (esperado: 'www.bens2i.com')")
+        if cname_content != "bens2i.com":
+            errors.append(f"Conteudo de CNAME invalido: '{cname_content}' (esperado: 'bens2i.com')")
 
     robots_path = ROOT / "robots.txt"
     if robots_path.is_file():
         robots_text = read_utf8_no_bom(robots_path, errors)
-        if "Sitemap: https://www.bens2i.com/sitemap.xml" not in robots_text:
-            errors.append("robots.txt deve apontar para 'Sitemap: https://www.bens2i.com/sitemap.xml'")
+        if "Sitemap: https://bens2i.com/sitemap.xml" not in robots_text:
+            errors.append("robots.txt deve apontar para 'Sitemap: https://bens2i.com/sitemap.xml'")
 
     sitemap_path = ROOT / "sitemap.xml"
     if sitemap_path.is_file():
@@ -194,11 +194,12 @@ def check_cname_robots_sitemap(errors: list[str]) -> None:
             errors.append(f"sitemap.xml nao e um XML valido: {exc}")
         else:
             ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-            loc = root_el.find(".//sm:loc", ns)
+            locs = [(el.text or "").strip() for el in root_el.findall(".//sm:loc", ns)]
+            for expected_loc in ("https://bens2i.com/", "https://bens2i.com/laboratorio.html"):
+                if expected_loc not in locs:
+                    errors.append(f"sitemap.xml deve listar <loc>{expected_loc}</loc>")
             changefreq = root_el.find(".//sm:changefreq", ns)
             priority = root_el.find(".//sm:priority", ns)
-            if loc is None or (loc.text or "").strip() != "https://www.bens2i.com/":
-                errors.append("sitemap.xml deve listar <loc>https://www.bens2i.com/</loc>")
             if changefreq is None or (changefreq.text or "").strip() != "monthly":
                 errors.append("sitemap.xml deve conter <changefreq>monthly</changefreq>")
             if priority is None or (priority.text or "").strip() != "1.0":
@@ -238,10 +239,10 @@ def check_index_html(errors: list[str]) -> None:
     required_snippets = [
         '<html lang="pt-BR">',
         '<meta name="viewport" content="width=device-width, initial-scale=1.0">',
-        '<link rel="canonical" href="https://www.bens2i.com/">',
+        '<link rel="canonical" href="https://bens2i.com/" />',
         '<script type="application/ld+json">',
-        'property="og:url" content="https://www.bens2i.com/"',
-        'property="og:image" content="./assets/img/og-cover.svg"',
+        'property="og:url" content="https://bens2i.com/"',
+        'property="og:image" content="https://bens2i.com/assets/img/og-cover.svg"',
         'name="twitter:card" content="summary_large_image"',
         'id="phone"',
         'https://bens2i.goatcounter.com/count',
@@ -249,6 +250,10 @@ def check_index_html(errors: list[str]) -> None:
     for snippet in required_snippets:
         if snippet not in html:
             errors.append(f"index.html ausente de trecho obrigatorio: {snippet}")
+
+    for forbidden_host in ("bens2i.github.io", "www.bens2i.com", "noindex"):
+        if forbidden_host in html.lower():
+            errors.append(f"Trecho proibido ('{forbidden_host}') encontrado em index.html")
 
     if "benjibenisi2@gmail.com" in html:
         errors.append("E-mail pessoal nao deve ficar exposto em index.html (use contato@bens2i.com)")
@@ -273,8 +278,8 @@ def check_index_html(errors: list[str]) -> None:
                     errors.append(f"JSON-LD deve mencionar '{term}'")
             if data.get("@type") != "ProfessionalService":
                 errors.append("JSON-LD deve ter @type igual a 'ProfessionalService'")
-            if data.get("url") != "https://www.bens2i.com/":
-                errors.append("JSON-LD deve ter url igual a 'https://www.bens2i.com/'")
+            if data.get("url") != "https://bens2i.com/":
+                errors.append("JSON-LD deve ter url igual a 'https://bens2i.com/'")
             if data.get("email") != "contato@bens2i.com":
                 errors.append("JSON-LD deve conter email mascarado 'contato@bens2i.com'")
 
@@ -307,13 +312,17 @@ def check_laboratorio_html(errors: list[str]) -> None:
     required_snippets = [
         '<html lang="pt-BR">',
         '<meta name="viewport" content="width=device-width, initial-scale=1.0">',
-        '<link rel="canonical" href="https://www.bens2i.com/laboratorio.html">',
+        '<link rel="canonical" href="https://bens2i.com/laboratorio.html" />',
         'href="./index.html"',
         'https://bens2i.goatcounter.com/count',
     ]
     for snippet in required_snippets:
         if snippet not in html:
             errors.append(f"laboratorio.html ausente de trecho obrigatorio: {snippet}")
+
+    for forbidden_host in ("bens2i.github.io", "www.bens2i.com", "noindex"):
+        if forbidden_host in html.lower():
+            errors.append(f"Trecho proibido ('{forbidden_host}') encontrado em laboratorio.html")
 
     if "benjibenisi2@gmail.com" in html:
         errors.append("E-mail pessoal nao deve ficar exposto em laboratorio.html")

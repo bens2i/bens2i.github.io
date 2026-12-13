@@ -110,8 +110,8 @@ ol {
 .header-inner {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  padding: 10px 0;
+  gap: 2px;
+  padding: 6px 0;
 }
 
 .header-top {
@@ -153,6 +153,8 @@ ol {
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(to right, black 88%, transparent 100%);
+  mask-image: linear-gradient(to right, black 88%, transparent 100%);
 }
 
 .nav-scroll::-webkit-scrollbar {
@@ -233,7 +235,7 @@ ol {
 
 .section {
   padding: 56px 0;
-  scroll-margin-top: 96px;
+  scroll-margin-top: 120px;
 }
 
 .section-subtle {
@@ -282,7 +284,7 @@ ol {
    ========================================================================== */
 
 .hero-section {
-  padding: 56px 0 64px;
+  padding: 44px 0 52px;
 }
 
 .hero-content {
@@ -308,6 +310,7 @@ ol {
 .hero-actions {
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
   gap: 12px;
   margin-top: 32px;
 }
@@ -361,13 +364,15 @@ ol {
 .btn-ghost {
   background-color: transparent;
   color: var(--accent-primary);
-  border-color: var(--border-subtle);
+  border-color: transparent;
 }
 
 .btn-ghost:hover {
   background-color: var(--pastel-sage-bg);
   color: var(--pastel-sage-text);
   border-color: transparent;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .btn:disabled {
@@ -421,7 +426,7 @@ ol {
   position: relative;
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 16 / 8.5;
   overflow: hidden;
   border-bottom: 1px solid var(--border-subtle);
   background-color: var(--bg-subtle);
@@ -447,8 +452,8 @@ ol {
   flex-direction: column;
   justify-content: space-between;
   flex: 1 1 auto;
-  gap: 20px;
-  padding: 22px 24px 24px;
+  gap: 14px;
+  padding: 18px 18px 20px;
 }
 
 .card-body {
@@ -462,32 +467,24 @@ ol {
   align-items: center;
   gap: 6px;
   align-self: flex-start;
-  padding: 5px 11px;
-  border-radius: var(--radius-pill);
+  padding: 0;
+  border-radius: 0;
+  background-color: transparent;
+  color: var(--text-secondary);
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.74rem;
   font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   line-height: 1.2;
 }
 
-.badge-sage {
-  background-color: var(--pastel-sage-bg);
-  color: var(--pastel-sage-text);
-}
-
-.badge-lavender {
-  background-color: var(--pastel-lavender-bg);
-  color: var(--pastel-lavender-text);
-}
-
-.badge-sand {
-  background-color: var(--pastel-sand-bg);
-  color: var(--pastel-sand-text);
-}
-
+.badge-sage,
+.badge-lavender,
+.badge-sand,
 .badge-sky {
-  background-color: var(--pastel-sky-bg);
-  color: var(--pastel-sky-text);
+  background-color: transparent;
+  color: var(--text-secondary);
 }
 
 .card-title {
@@ -554,9 +551,9 @@ ol {
 .timeline-item:not(:last-child)::before {
   content: "";
   position: absolute;
-  top: 40px;
-  bottom: 4px;
-  left: 18px;
+  top: 38px;
+  bottom: 0;
+  left: 18.5px;
   width: 1px;
   background-color: var(--border-subtle);
 }
@@ -597,6 +594,22 @@ ol {
   font-size: 0.95rem;
   line-height: 1.65;
   color: var(--text-secondary);
+}
+
+.timeline-sublist {
+  margin-top: 10px;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.93rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.timeline-sublist strong {
+  color: var(--text-primary);
+  font-weight: 600;
 }
 
 .timeline-footnote {
@@ -904,7 +917,7 @@ ol {
 .form-input::placeholder,
 .form-textarea::placeholder {
   color: var(--text-secondary);
-  opacity: 0.78;
+  opacity: 0.95;
 }
 
 .form-input:hover,
@@ -1038,6 +1051,8 @@ ol {
   .nav-scroll {
     order: 2;
     width: auto;
+    -webkit-mask-image: none;
+    mask-image: none;
   }
 
   .site-nav {
@@ -1050,7 +1065,7 @@ ol {
   }
 
   .hero-section {
-    padding: 84px 0 88px;
+    padding: 72px 0 76px;
   }
 
   .hero-actions {
@@ -1061,6 +1076,7 @@ ol {
 
   .section {
     padding: 76px 0;
+    scroll-margin-top: 84px;
   }
 
   .section-lab,
@@ -1083,8 +1099,9 @@ ol {
   }
 
   .timeline-item:not(:last-child)::before {
-    top: 46px;
-    left: 21px;
+    top: 44px;
+    bottom: 0;
+    left: 21.5px;
   }
 
   .timeline-step {
@@ -1107,7 +1124,12 @@ ol {
     padding: 0;
   }
 
+  .card-media {
+    aspect-ratio: 16 / 9;
+  }
+
   .card-content {
+    gap: 20px;
     padding: 24px 28px 28px;
   }
 

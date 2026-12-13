@@ -167,6 +167,7 @@ ol {
   gap: 6px;
   width: max-content;
   min-width: 100%;
+  padding-right: 28px;
 }
 
 .nav-link {
@@ -626,8 +627,8 @@ ol {
   padding: 22px 24px;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-subtle);
-  border-left: 3px solid var(--accent-primary);
-  background-color: var(--bg-subtle);
+  background-color: var(--bg-surface);
+  box-shadow: var(--shadow-sm);
 }
 
 .ai-callout-title {
@@ -774,8 +775,6 @@ ol {
 }
 
 .about-text {
-  padding-left: 18px;
-  border-left: 2px solid var(--accent-primary);
   font-size: clamp(0.98rem, 2.2vw, 1.06rem);
   line-height: 1.75;
   color: var(--text-secondary);
@@ -788,14 +787,14 @@ ol {
 .contact-layout {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 28px;
+  gap: 20px;
   align-items: start;
 }
 
 .contact-info {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 12px;
   min-width: 0;
 }
 
@@ -803,7 +802,7 @@ ol {
   display: flex;
   align-items: flex-start;
   gap: 12px;
-  padding: 16px 18px;
+  padding: 12px 14px;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-subtle);
   background-color: var(--bg-surface);
@@ -826,8 +825,8 @@ ol {
 .direct-email-card {
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  padding: 18px;
+  gap: 8px;
+  padding: 14px;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-subtle);
   background-color: var(--bg-surface);
@@ -1058,6 +1057,7 @@ ol {
   .site-nav {
     min-width: 0;
     gap: 4px;
+    padding-right: 0;
   }
 
   .theme-toggle {
@@ -1144,11 +1144,18 @@ ol {
   .card-actions {
     flex-direction: row;
     flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
   }
 
   .card-actions .btn {
     width: auto;
-    flex: 1 1 auto;
+    flex: 0 1 auto;
+  }
+
+  .card-actions .btn-ghost {
+    padding-inline: 12px;
+    font-weight: 500;
   }
 
   .form-fallback-actions {
@@ -1174,15 +1181,26 @@ ol {
   }
 }
 
+[data-theme="dark"] .card,
+[data-theme="dark"] .contact-form-card,
+[data-theme="dark"] .ai-callout {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04), var(--shadow-sm);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
 
-  *,
-  *::before,
-  *::after {
-    transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
+  .card--preview:hover .card-media img,
+  .card--lab:hover .lab-media img,
+  .btn:active,
+  .theme-toggle:active {
+    transform: none;
+  }
+
+  .card-media img,
+  .lab-media img {
+    transition: none;
   }
 }

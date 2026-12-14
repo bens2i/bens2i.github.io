@@ -28,6 +28,9 @@ REQUIRED_FILES = [
     "assets/img/previews/estoque.svg",
     "assets/img/previews/funil-vendas.svg",
     "assets/img/previews/monitor-cliente.svg",
+    "assets/img/previews/rh-clt-pj.svg",
+    "assets/img/previews/rh-metas.svg",
+    "assets/img/previews/rh-headcount.svg",
     "assets/img/previews/rain-forecast.svg",
     "assets/img/previews/allocation-br.svg",
     "assets/img/previews/allocation-us.svg",
@@ -41,6 +44,9 @@ DEMO_URLS = [
     "https://bens2i.com/sim_Cntrl_estoq/",
     "https://bens2i.com/Funil_Vendas_Demo/",
     "https://bens2i.com/monitor_cliente_demo/",
+    "https://bens2i.com/RH_demo_clt_pj/",
+    "https://bens2i.com/RH_demo_metas/",
+    "https://bens2i.com/RH_demo_headcount/",
 ]
 
 LAB_URLS = [
@@ -214,6 +220,9 @@ def check_cname_robots_sitemap(errors: list[str]) -> None:
         "assets/img/previews/estoque.svg",
         "assets/img/previews/funil-vendas.svg",
         "assets/img/previews/monitor-cliente.svg",
+        "assets/img/previews/rh-clt-pj.svg",
+        "assets/img/previews/rh-metas.svg",
+        "assets/img/previews/rh-headcount.svg",
         "assets/img/previews/rain-forecast.svg",
         "assets/img/previews/allocation-br.svg",
         "assets/img/previews/allocation-us.svg",

@@ -35,6 +35,7 @@ REQUIRED_FILES = [
     "assets/img/previews/allocation-br.svg",
     "assets/img/previews/allocation-us.svg",
     "assets/img/previews/budget-inflation.svg",
+    "assets/img/previews/pausa.svg",
 ]
 
 DEMO_URLS = [
@@ -54,6 +55,7 @@ LAB_URLS = [
     "https://bens2i.com/Resource_Allocation/",
     "https://bens2i.com/budget_infl/",
     "https://bens2i.com/rain_forecast/",
+    "https://bens2i.com/pausa/",
 ]
 
 OFFICIAL_TEXTS = [
@@ -75,7 +77,7 @@ OFFICIAL_TEXTS = [
     "Já tentou resolver um gargalo com IA ou um sistema novo e acabou criando mais trabalho?",
     "Meu trabalho é encontrar o caminho mais eficiente para o seu problema — não empurrar tecnologia.",
     "Laboratório",
-    "Acessar o laboratório ↗",
+    "Acessar o laboratório →",
     "Engenheiro formado pela Poli-USP",
     "Tem algum processo que poderia ser mais simples?",
     "Envie uma mensagem para agendarmos a conversa inicial de 30 minutos.",
@@ -227,6 +229,7 @@ def check_cname_robots_sitemap(errors: list[str]) -> None:
         "assets/img/previews/allocation-br.svg",
         "assets/img/previews/allocation-us.svg",
         "assets/img/previews/budget-inflation.svg",
+        "assets/img/previews/pausa.svg",
     ]
     for svg_rel in svg_files:
         svg_path = ROOT / svg_rel

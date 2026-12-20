@@ -108,6 +108,66 @@
   }
 
   /* ------------------------------------------------------------------------
+     Abas da Vitrine de Demonstracoes (3 areas, 3 cards por vez)
+     ------------------------------------------------------------------------ */
+
+  function initDemoTabs() {
+    const tablist = document.querySelector(".demo-tabs[role='tablist']");
+    if (!tablist) {
+      return;
+    }
+
+    const tabs = Array.from(tablist.querySelectorAll("[role='tab']"));
+    if (!tabs.length) {
+      return;
+    }
+
+    function activateTab(targetTab, moveFocus) {
+      tabs.forEach((tab) => {
+        const isSelected = tab === targetTab;
+        const panelId = tab.getAttribute("aria-controls");
+        const panel = panelId ? document.getElementById(panelId) : null;
+
+        tab.setAttribute("aria-selected", String(isSelected));
+        tab.setAttribute("tabindex", isSelected ? "0" : "-1");
+
+        if (panel) {
+          panel.hidden = !isSelected;
+        }
+      });
+
+      if (moveFocus) {
+        targetTab.focus();
+      }
+    }
+
+    tabs.forEach((tab, index) => {
+      tab.addEventListener("click", () => {
+        activateTab(tab, false);
+      });
+
+      tab.addEventListener("keydown", (event) => {
+        let nextIndex = null;
+
+        if (event.key === "ArrowRight") {
+          nextIndex = (index + 1) % tabs.length;
+        } else if (event.key === "ArrowLeft") {
+          nextIndex = (index - 1 + tabs.length) % tabs.length;
+        } else if (event.key === "Home") {
+          nextIndex = 0;
+        } else if (event.key === "End") {
+          nextIndex = tabs.length - 1;
+        }
+
+        if (nextIndex !== null) {
+          event.preventDefault();
+          activateTab(tabs[nextIndex], true);
+        }
+      });
+    });
+  }
+
+  /* ------------------------------------------------------------------------
      Pre-selecao de Demonstracao no Formulario de Contato
      ------------------------------------------------------------------------ */
 
@@ -185,7 +245,7 @@
       `Nome: ${payload.name}`,
       `E-mail: ${payload.email}`,
       `Celular: ${payload.phone}`,
-      `Assunto / Ferramenta: ${payload.interest}`,
+      `Assunto / Solução: ${payload.interest}`,
       "",
       "Mensagem:",
       payload.message
@@ -338,6 +398,7 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     initThemeToggle();
+    initDemoTabs();
     initDemoButtons();
     initCopyEmailButtons();
     initContactForm();

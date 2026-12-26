@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color Summary for Google Sheets — Sum &amp; Count Cells by Color</title>
+  <meta name="description" content="Sum, count, average, min, and max cells by background or font color directly from a clean Google Sheets sidebar — no broken custom formulas.">
+  <link rel="canonical" href="https://bens2i.com/color-summary/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://bens2i.com/color-summary/">
+  <meta property="og:title" content="Color Summary for Google Sheets">
+  <meta property="og:description" content="Sum, count, average, min, and max cells by background or font color directly from a clean sidebar — no broken custom formulas.">
+
+  <!-- Theme initialization (matches bens2i.com preference, avoids flash) -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("portfolio_theme");
+        var resolvedTheme = savedTheme === "dark" || savedTheme === "light"
+          ? savedTheme
+          : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", resolvedTheme);
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+
+  <!-- Typography (same Google Fonts as bens2i.com) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <div class="header-top">
+          <a class="brand-link" href="./index.html" aria-label="Color Summary — Home">
+            <span class="brand-mark" aria-hidden="true">
+              <span class="brand-mark-a"></span>
+              <span class="brand-mark-b"></span>
+              <span class="brand-mark-c"></span>
+              <span class="brand-mark-d"></span>
+            </span>
+            <span class="brand-wordmark">Color <span class="brand-wordmark-accent">Summary</span></span>
+          </a>
+
+          <button
+            id="theme-toggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="Toggle light and dark theme"
+            title="Toggle theme"
+          >
+            <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5"/>
+              <line x1="12" y1="1" x2="12" y2="3"/>
+              <line x1="12" y1="21" x2="12" y2="23"/>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+              <line x1="1" y1="12" x2="3" y2="12"/>
+              <line x1="21" y1="12" x2="23" y2="12"/>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="nav-scroll">
+          <nav class="site-nav" aria-label="Primary navigation">
+            <a class="nav-link" href="#how-it-works">How it works</a>
+            <a class="nav-link" href="#preview">Sidebar Preview</a>
+            <a class="nav-link" href="#pricing">Pricing</a>
+            <a class="nav-link" href="#support">Support</a>
+            <a class="nav-link" href="./privacy.html">Privacy</a>
+            <a class="nav-link" href="./terms.html">Terms</a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="top" class="hero-section">
+      <div class="container">
+        <div class="hero-content">
+          <span class="section-eyebrow">Google Sheets Editor Add-on</span>
+          <h1 class="hero-title">Color Summary for Google Sheets</h1>
+          <p class="hero-subtitle">Sum, count, average, min, and max cells by background or font color directly from a clean sidebar — no broken custom formulas.</p>
+          <div class="hero-actions">
+            <!-- TODO: Replace with Marketplace URL after approval -->
+            <a class="btn btn-primary" href="#">Install on Google Workspace Marketplace</a>
+            <a class="btn btn-secondary" href="#pricing">View Pricing</a>
+          </div>
+          <p class="hero-microcopy">Runs directly inside Google Sheets with <code>@OnlyCurrentDoc</code> permissions. Your spreadsheet data never leaves Google.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how-it-works" class="section section-divider">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title">How it works</h2>
+          <p class="section-subtitle">Turn color-coded spreadsheets into reliable totals in seconds — without volatile Apps Script formulas or manual filtering.</p>
+        </header>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <h3 class="card-title">Select range or full sheet</h3>
+            <p class="card-text">Highlight any range of cells or let Color Summary scan your entire active sheet automatically.</p>
+          </article>
+
+          <article class="step-card">
+            <h3 class="card-title">Click Analyze in the sidebar</h3>
+            <p class="card-text">Choose background or font color mode and immediately see every color group with exact counts and numeric totals.</p>
+          </article>
+
+          <article class="step-card">
+            <h3 class="card-title">Insert a formatted summary table in 1 click</h3>
+            <p class="card-text">Drop a clean, color-matched summary table right into your spreadsheet — ready for reports and reviews.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Highlight: 300px Sidebar Mockup -->
+    <section id="preview" class="section section-subtle">
+      <div class="container">
+        <div class="preview-layout">
+          <div class="preview-copy">
+            <header class="section-header" style="margin-bottom: 8px;">
+              <span class="section-eyebrow">Clean 300px Sidebar</span>
+              <h2 class="section-title">Built to stay out of your way</h2>
+              <p class="section-subtitle">Custom color formulas in Google Sheets break on recalculation and fail to update when formatting changes. Color Summary runs on demand in a native sidebar so numbers are always accurate when you need them.</p>
+            </header>
+
+            <ul class="feature-list">
+              <li>
+                <span class="feature-check" aria-hidden="true">✓</span>
+                <span>Groups cells by exact hexadecimal background or font color.</span>
+              </li>
+              <li>
+                <span class="feature-check" aria-hidden="true">✓</span>
+                <span>Computes Count, Sum, Average, Min, and Max cleanly, ignoring non-numeric labels.</span>
+              </li>
+              <li>
+                <span class="feature-check" aria-hidden="true">✓</span>
+                <span>Zero external servers — all calculations execute inside your Google session.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="sidebar-stage">
+            <aside class="sheets-sidebar" aria-label="Color Summary sidebar preview">
+              <div class="sheets-sidebar-header">
+                <span class="sheets-sidebar-title">
+                  <span class="sheets-sidebar-dot" aria-hidden="true"></span>
+                  Color Summary
+                </span>
+                <span class="sheets-sidebar-range">B2:E48</span>
+              </div>
+
+              <div class="sheets-sidebar-controls" role="presentation">
+                <span class="sheets-tab sheets-tab--active">Background</span>
+                <span class="sheets-tab">Font Color</span>
+              </div>
+
+              <div class="sheets-sidebar-meta">
+                <span>4 color groups</span>
+                <span>142 cells</span>
+              </div>
+
+              <div class="color-groups">
+                <div class="color-group-card">
+                  <div class="color-group-top">
+                    <span class="color-swatch-wrap">
+                      <span class="color-swatch" style="background-color: #D9EAD3;" aria-hidden="true"></span>
+                      <span class="color-hex">#D9EAD3</span>
+                    </span>
+                    <span class="color-label">Paid</span>
+                  </div>
+                  <div class="color-metrics">
+                    <div class="color-metric">
+                      <span class="color-metric-label">Count</span>
+                      <span class="color-metric-value">48</span>
+                    </div>
+                    <div class="color-metric">
+                      <span class="color-metric-label">Sum</span>
+                      <span class="color-metric-value">18,450</span>
+                    </div>
+                    <div class="color-metric">
+                      <span class="color-metric-label">Avg</span>
+                      <span class="color-metric-value">384.38</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="color-group-card">
+                  <div class="color-group-top">
+                    <span class="color-swatch-wrap">
+                      <span class="color-swatch" style="background-color: #FCE5CD;" aria-hidden="true"></span>
+                      <span class="color-hex">#FCE5CD</span>
+                    </span>
+                    <span class="color-label">Pending</span>
+                  </div>
+                  <div class="color-metrics">
+                    <div class="color-metric">
+                      <span class="color-metric-label">Count</span>
+                      <span class="color-metric-value">31</span>
+                    </div>
+                    <div class="color-metric">
+                      <span class="color-metric-label">Sum</span>
+                      <span class="color-metric-value">9,120</span>
+                    </div>
+                    <div class="color-metric">
+                      <span class="color-metric-label">Avg</span>
+                      <span class="color-metric-value">294.19</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="color-group-card">
+                  <div class="color-group-top">
+                    <span class="color-swatch-wrap">
+                      <span class="color-swatch" style="background-color: #CFE2F3;" aria-hidden="true"></span>
+                      <span class="color-hex">#CFE2F3</span>
+                    </span>
+                    <span class="color-label">Forecast</span>
+                  </div>
+                  <div class="color-metrics">
+                    <div class="color-metric">
+                      <span class="color-metric-label">Count</span>
+                      <span class="color-metric-value">42</span>
+                    </div>
+                    <div class="color-metric">
+                      <span class="color-metric-label">Sum</span>
+                      <span class="color-metric-value">14,700</span>
+                    </div>
+                    <div class="color-metric">
+                      <span class="color-metric-label">Avg</span>
+                      <span class="color-metric-value">350.00</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="color-group-card">
+                  <div class="color-group-top">
+                    <span class="color-swatch-wrap">
+                      <span class="color-swatch" style="background-color: #F4CCCC;" aria-hidden="true"></span>
+                      <span class="color-hex">#F4CCCC</span>
+                    </span>
+                    <span class="color-label">Overdue</span>
+                  </div>
+                  <div class="color-metrics">
+                    <div class="color-metric">
+                      <span class="color-metric-label">Count</span>
+                      <span class="color-metric-value">21</span>
+                    </div>
+                    <div class="color-metric">
+                      <span class="color-metric-label">Sum</span>
+                      <span class="color-metric-value">4,305</span>
+                    </div>
+                    <div class="color-metric">
+                      <span class="color-metric-label">Avg</span>
+                      <span class="color-metric-value">205.00</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="sheets-sidebar-footer">
+                <div class="sheets-mock-btn" aria-hidden="true">Insert Summary Table</div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simple Pricing -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title">Simple Pricing</h2>
+          <p class="section-subtitle">Start free on everyday sheets. Upgrade to Pro when you work with larger ranges or want full statistics and 1-click summary tables.</p>
+        </header>
+
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <div>
+              <div class="pricing-header">
+                <span class="pricing-badge">Free</span>
+                <h3 class="card-title">Starter</h3>
+                <div class="pricing-price">
+                  <span class="pricing-amount">$0</span>
+                  <span class="pricing-period">/ forever</span>
+                </div>
+                <p class="card-text">Great for quick checks and small color-coded trackers.</p>
+              </div>
+
+              <ul class="pricing-features" style="margin-top: 20px;">
+                <li>
+                  <span class="feature-check" aria-hidden="true">✓</span>
+                  <span>Up to <strong>500 cells</strong> per scan</span>
+                </li>
+                <li>
+                  <span class="feature-check" aria-hidden="true">✓</span>
+                  <span><strong>Sum &amp; Count</strong> by background or font color</span>
+                </li>
+                <li>
+                  <span class="feature-check" aria-hidden="true">✓</span>
+                  <span>Instant sidebar preview with hex color swatches</span>
+                </li>
+                <li>
+                  <span class="feature-check" aria-hidden="true">✓</span>
+                  <span>No account or credit card required</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- TODO: Replace with Marketplace URL after approval -->
+            <a class="btn btn-secondary" href="#">Install Free Add-on</a>
+          </article>
+
+          <article class="pricing-card pricing-card--pro">
+            <div>
+              <div class="pricing-header">
+                <span class="pricing-badge">Pro</span>
+                <h3 class="card-title">Full Power</h3>
+                <div class="pricing-price">
+                  <span class="pricing-amount">$19</span>
+                  <span class="pricing-period">one-time</span>
+                </div>
+                <p class="pricing-alt">or $5/month — cancel anytime · 14-day refund policy</p>
+              </div>
+
+              <ul class="pricing-features" style="margin-top: 20px;">
+                <li>
+                  <span class="feature-check" aria-hidden="true">✓</span>
+                  <span><strong>Unlimited cells</strong> per scan</span>
+                </li>
+                <li>
+                  <span class="feature-check" aria-hidden="true">✓</span>
+                  <span><strong>Sum, Count, Average, Min &amp; Max</strong></span>
+                </li>
+                <li>
+                  <span class="feature-check" aria-hidden="true">✓</span>
+                  <span><strong>1-click formatted summary table</strong> inserted into your sheet</span>
+                </li>
+                <li>
+                  <span class="feature-check" aria-hidden="true">✓</span>
+                  <span>Secure checkout via Lemon Squeezy &amp; priority email support</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- TODO: Replace with Marketplace URL after approval -->
+            <a class="btn btn-primary" href="#">Install on Google Workspace Marketplace</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support -->
+    <section id="support" class="section section-divider">
+      <div class="container">
+        <div class="support-card">
+          <div>
+            <h2 class="support-title">Need help or have a question?</h2>
+            <p class="support-text">Whether you need assistance activating a Pro license, have a feature request, or want to report a bug, reach out directly by email.</p>
+          </div>
+          <a class="support-email" href="mailto:contato@bens2i.com">contato@bens2i.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <strong class="brand-wordmark">Color <span class="brand-wordmark-accent">Summary</span></strong>
+          <span>Google Sheets Editor Add-on</span>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a class="footer-link" href="./privacy.html">Privacy Policy</a>
+          <a class="footer-link" href="./terms.html">Terms of Service</a>
+          <a class="footer-link footer-link--muted" href="https://bens2i.com/" rel="noopener noreferrer">bens2i.com ↗</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById("theme-toggle");
+      if (!toggle) return;
+      toggle.addEventListener("click", function () {
+        var current = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+        var next = current === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        try {
+          localStorage.setItem("portfolio_theme", next);
+        } catch (error) {
+          /* ignore storage restrictions */
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

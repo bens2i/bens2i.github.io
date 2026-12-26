@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Color Summary for Google Sheets</title>
+  <meta name="description" content="Privacy Policy for Color Summary for Google Sheets. Learn how cell data is processed locally in your session and how we comply with Google API Services User Data Policy.">
+  <link rel="canonical" href="https://bens2i.com/color-summary/privacy.html">
+
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("portfolio_theme");
+        var resolvedTheme = savedTheme === "dark" || savedTheme === "light"
+          ? savedTheme
+          : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", resolvedTheme);
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <div class="header-top">
+          <a class="brand-link" href="./index.html" aria-label="Color Summary — Home">
+            <span class="brand-mark" aria-hidden="true">
+              <span class="brand-mark-a"></span>
+              <span class="brand-mark-b"></span>
+              <span class="brand-mark-c"></span>
+              <span class="brand-mark-d"></span>
+            </span>
+            <span class="brand-wordmark">Color <span class="brand-wordmark-accent">Summary</span></span>
+          </a>
+
+          <button
+            id="theme-toggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="Toggle light and dark theme"
+            title="Toggle theme"
+          >
+            <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5"/>
+              <line x1="12" y1="1" x2="12" y2="3"/>
+              <line x1="12" y1="21" x2="12" y2="23"/>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+              <line x1="1" y1="12" x2="3" y2="12"/>
+              <line x1="21" y1="12" x2="23" y2="12"/>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="nav-scroll">
+          <nav class="site-nav" aria-label="Primary navigation">
+            <a class="nav-link" href="./index.html">Overview</a>
+            <a class="nav-link" href="./index.html#pricing">Pricing</a>
+            <a class="nav-link" href="./privacy.html" aria-current="page">Privacy</a>
+            <a class="nav-link" href="./terms.html">Terms</a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="legal-hero">
+      <div class="container">
+        <a class="back-link" href="./index.html">← Back to Color Summary</a>
+        <h1 class="section-title">Privacy Policy</h1>
+        <p class="legal-meta">Last updated: December 26, 2026</p>
+      </div>
+    </section>
+
+    <section class="legal-section">
+      <div class="container">
+        <div class="legal-content">
+          <div class="legal-block">
+            <h2>1. Overview</h2>
+            <p>Color Summary for Google Sheets ("Color Summary", "we", "our") is a Google Sheets Editor Add-on operated by bens2i. We are committed to protecting your privacy and handling your data with complete transparency.</p>
+          </div>
+
+          <div class="legal-block">
+            <h2>2. Data Accessed</h2>
+            <p>Color Summary requests only the minimal permission required to function: <code>https://www.googleapis.com/auth/spreadsheets.currentonly</code> (enforced via Google Apps Script's <code>@OnlyCurrentDoc</code> annotation).</p>
+            <ul>
+              <li><strong>Active spreadsheet only:</strong> The add-on reads cell values, background colors, and font colors solely from the Google Sheet you currently have open and actively invoke the add-on on.</li>
+              <li><strong>No Drive-wide access:</strong> Color Summary cannot view, list, or access any other spreadsheets, documents, or files in your Google Drive.</li>
+              <li><strong>Optional summary output:</strong> When you click "Insert Summary Table", the add-on writes the summary table into the current spreadsheet at your request.</li>
+            </ul>
+          </div>
+
+          <div class="legal-block">
+            <h2>3. How Your Data Is Processed</h2>
+            <p>All cell values and color metadata are processed strictly in real time during your active session within Google Apps Script to compute counts, sums, averages, minimums, and maximums for the sidebar display.</p>
+            <p><strong>No spreadsheet data is stored, logged, shared, sold, or transmitted to external servers.</strong> Once your analysis finishes or you close the sidebar, no copy of your spreadsheet content is retained by Color Summary.</p>
+          </div>
+
+          <div class="legal-block">
+            <h2>4. Local Storage &amp; License Status</h2>
+            <p>If you activate a Pro license, Color Summary stores only your license activation status (and license key validation state) inside your own Google account's Apps Script <code>UserProperties</code>. No spreadsheet content is ever written to <code>UserProperties</code>.</p>
+          </div>
+
+          <div class="legal-block">
+            <h2>5. Payments &amp; Third-Party Processors</h2>
+            <p>Paid Pro plans (one-time or monthly subscription) are processed securely by our Merchant of Record, <strong>Lemon Squeezy</strong>. When you purchase or validate a Pro license, payment details are handled directly by Lemon Squeezy under their own privacy policy. Color Summary does not collect, process, or store credit card numbers or billing information.</p>
+          </div>
+
+          <div class="legal-block limited-use-box">
+            <h2>6. Google API Services User Data Policy (Limited Use)</h2>
+            <p>Color Summary's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+          </div>
+
+          <div class="legal-block">
+            <h2>7. Data Retention &amp; Revoking Access</h2>
+            <p>Because Color Summary does not store your spreadsheet data on external servers, there is no remote spreadsheet data to delete. You can revoke the add-on's access at any time from your Google Account security settings or by uninstalling Color Summary from Google Workspace Marketplace.</p>
+          </div>
+
+          <div class="legal-block">
+            <h2>8. Contact Us</h2>
+            <p>If you have any questions about this Privacy Policy or how Color Summary handles data, please contact us at <a class="legal-link" href="mailto:contato@bens2i.com">contato@bens2i.com</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <strong class="brand-wordmark">Color <span class="brand-wordmark-accent">Summary</span></strong>
+          <span>Google Sheets Editor Add-on</span>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a class="footer-link" href="./privacy.html">Privacy Policy</a>
+          <a class="footer-link" href="./terms.html">Terms of Service</a>
+          <a class="footer-link footer-link--muted" href="https://bens2i.com/" rel="noopener noreferrer">bens2i.com ↗</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById("theme-toggle");
+      if (!toggle) return;
+      toggle.addEventListener("click", function () {
+        var current = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+        var next = current === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        try {
+          localStorage.setItem("portfolio_theme", next);
+        } catch (error) {
+          /* ignore storage restrictions */
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
